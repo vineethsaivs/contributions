@@ -1,12 +1,12 @@
 # Open-source contributions
 
-_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 1, 2026 at 10:57 AM PT_
+_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 2, 2026 at 10:15 AM PT_
 
 | PRs | Merged | Open | Merge rate | Projects | Streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **608** | **293** | **234** | **78%** | **42** | **173 days** |
+| **612** | **295** | **236** | **78%** | **42** | **174 days** |
 
-_2347 GitHub contributions in the last year · 114 in the last 7 days · 588 in the last 30._
+_2355 GitHub contributions in the last year · 89 in the last 7 days · 584 in the last 30._
 
 ## Bug reports
 
@@ -19,10 +19,14 @@ _2347 GitHub contributions in the last year · 114 in the last 7 days · 588 in 
 
 | Date | Project | What | Status |
 |---|---|---|---|
+| 2026-12-02 | [unsloth-zoo #3191](https://github.com/unslothai/unsloth-zoo/pull/3191) | CPU `save_pretrained_merged(push_to_hub=True)` now uploads instead of only saving locally. | Open |
+| 2026-12-02 | [unsloth-zoo #3190](https://github.com/unslothai/unsloth-zoo/pull/3190) | `train_on_responses_only` no longer trains Phi-4-mini tool results. | Open |
+| 2026-12-02 | [unsloth-zoo #3189](https://github.com/unslothai/unsloth-zoo/pull/3189) | `unsloth_train` now shuffles the training data every epoch instead of reading it in stored order. | Open |
+| 2026-12-02 | [unsloth-zoo #3188](https://github.com/unslothai/unsloth-zoo/pull/3188) | CPU `save_pretrained_gguf` now applies `imatrix_file` instead of silently dropping it. | Open |
 | 2026-12-01 | [unsloth-zoo #3065](https://github.com/unslothai/unsloth-zoo/pull/3065) | MLX `get_peft_model` now refuses `layers_to_transform` and other PEFT options instead of ignoring them. | Open |
 | 2026-12-01 | [unsloth-zoo #3064](https://github.com/unslothai/unsloth-zoo/pull/3064) | MLX `SFTTrainer` eval no longer leaves the longest rows out of `eval_loss`. | Open |
-| 2026-12-01 | [unsloth #20568](https://github.com/unslothai/unsloth/pull/20568) | The CPU backend now reloads a PiSSA LoRA adapter with the init that made it. | Open |
-| 2026-12-01 | [unsloth #20562](https://github.com/unslothai/unsloth/pull/20562) | CPU `UnslothTrainer` with `embedding_learning_rate` no longer turns off bfloat16 stochastic rounding. | Open |
+| 2026-12-01 | [unsloth #20568](https://github.com/unslothai/unsloth/pull/20568) | The CPU backend now reloads a PiSSA LoRA adapter with the init that made it. | Merged |
+| 2026-12-01 | [unsloth #20562](https://github.com/unslothai/unsloth/pull/20562) | CPU `UnslothTrainer` with `embedding_learning_rate` no longer turns off bfloat16 stochastic rounding. | Merged |
 | 2026-11-30 | [unsloth-zoo #3035](https://github.com/unslothai/unsloth-zoo/pull/3035) | CPU `get_peft_model` now honours `finetune_attention_modules` and `finetune_mlp_modules`, and refuses `qat_scheme`. | Open |
 | 2026-11-30 | [unsloth-zoo #3034](https://github.com/unslothai/unsloth-zoo/pull/3034) | The CPU SFT trainer now truncates at the model's `max_seq_length` when `max_length` is unset. | Open |
 | 2026-11-30 | [unsloth-zoo #3033](https://github.com/unslothai/unsloth-zoo/pull/3033) | Merged export no longer writes DistilBERT's `classifier` head over `pre_classifier.weight` in sharded checkpoints. | Open |
@@ -33,13 +37,8 @@ _2347 GitHub contributions in the last year · 114 in the last 7 days · 588 in 
 | 2026-11-29 | [unsloth #20313](https://github.com/unslothai/unsloth/pull/20313) | GGUF export now converts the merged model, not the local base folder, after `merge_and_unload()` or `unload()`. | Merged |
 | 2026-11-29 | [unsloth-zoo #3017](https://github.com/unslothai/unsloth-zoo/pull/3017) | `train_on_responses_only` auto-detection now trains Qwen3.8 turns that carry `reasoning_content`. | Open |
 | 2026-11-29 | [pytorch-lightning #22283](https://github.com/Lightning-AI/pytorch-lightning/pull/22283) | `fabric.load` of a sharded checkpoint now calls `load_state_dict` on schedulers and other stateful objects. | Open |
-| 2026-11-28 | [unsloth #20217](https://github.com/unslothai/unsloth/pull/20217) | SFT now truncates pre-tokenized rows to max_length with padded batches, custom collators and unpacked eval splits. | Merged |
-| 2026-11-28 | [unsloth #20216](https://github.com/unslothai/unsloth/pull/20216) | Default packing no longer cuts the completion off over-length pre-tokenized rows when truncation_mode is keep_end. | Merged |
-| 2026-11-28 | [pytorch-lightning #22251](https://github.com/Lightning-AI/pytorch-lightning/pull/22251) | Returning -1 from on_train_batch_start no longer advances step-interval LR schedulers for the skipped batch. | Open |
-| 2026-11-28 | [pytorch-lightning #22250](https://github.com/Lightning-AI/pytorch-lightning/pull/22250) | Resuming from a checkpoint saved on an epoch's last batch with StatefulDataLoader now runs the whole next epoch. | Open |
-| 2026-11-28 | [flax #5665](https://github.com/google/flax/pull/5665) | bridge.ToNNX now keeps a Linen module's collection updates, such as BatchNorm statistics, inside nnx.jit with graph=False or graph_updates=False. | Open |
 
-_Showing the 19 most recent. Open `index.html` for the full visual dashboard._
+_Showing the 18 most recent. Open `index.html` for the full visual dashboard._
 
 ---
 _Statuses are refreshed straight from the GitHub API, so this page reflects the live state of every pull request._
