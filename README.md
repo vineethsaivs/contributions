@@ -1,12 +1,12 @@
 # Open-source contributions
 
-_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 3, 2026 at 4:43 PM PT_
+_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 4, 2026 at 11:48 AM PT_
 
 | PRs | Merged | Open | Merge rate | Projects | Streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **617** | **295** | **241** | **78%** | **42** | **175 days** |
+| **621** | **295** | **245** | **78%** | **42** | **176 days** |
 
-_2364 GitHub contributions in the last year · 78 in the last 7 days · 577 in the last 30._
+_2373 GitHub contributions in the last year · 67 in the last 7 days · 568 in the last 30._
 
 ## Bug reports
 
@@ -19,6 +19,10 @@ _2364 GitHub contributions in the last year · 78 in the last 7 days · 577 in t
 
 | Date | Project | What | Status |
 |---|---|---|---|
+| 2026-12-04 | [unsloth-zoo #3308](https://github.com/unslothai/unsloth-zoo/pull/3308) | With sequence tiling on, output_router_logits returns one [rows, E] router_logits entry per MoE layer again instead of one [tile_rows, E] entry per tile. | Open |
+| 2026-12-04 | [unsloth-zoo #3303](https://github.com/unslothai/unsloth-zoo/pull/3303) | The CPU SFTTrainer tokenizes chat-templated text rows with one BOS and no extra EOS, as the GPU route does, instead of stock TRL's doubled tokens. | Open |
+| 2026-12-04 | [unsloth-zoo #3302](https://github.com/unslothai/unsloth-zoo/pull/3302) | The CPU backend clamps accelerate's gradient accumulation to 1, so each accumulation step on transformers 5.0 to 5.5 no longer trains with gradients 1/GA too small. | Open |
+| 2026-12-04 | [unsloth #21424](https://github.com/unslothai/unsloth/pull/21424) | Studio's embedding training counts the last, partial gradient accumulation window of each epoch, so progress and ETA no longer pass 100%. | Open |
 | 2026-12-03 | [unsloth #21296](https://github.com/unslothai/unsloth/pull/21296) | FastSentenceTransformer on the FastModel route keeps the checkpoint's padding side, so CLS-pooled embeddings no longer read pad tokens. | Open |
 | 2026-12-03 | [unsloth #21295](https://github.com/unslothai/unsloth/pull/21295) | Automatic context extension now multiplies a checkpoint's own linear RoPE factor instead of replacing it (deepseek-coder at 32K: 8, not 2). | Open |
 | 2026-12-03 | [Ray #68806](https://github.com/ray-project/ray/pull/68806) | PB2's Gaussian process learns an observation noise variance again, so noisy rewards no longer collapse its kernel and scatter its suggestions. | Open |
@@ -32,13 +36,8 @@ _2364 GitHub contributions in the last year · 78 in the last 7 days · 577 in t
 | 2026-12-01 | [unsloth-zoo #3064](https://github.com/unslothai/unsloth-zoo/pull/3064) | MLX `SFTTrainer` eval no longer leaves the longest rows out of `eval_loss`. | Open |
 | 2026-12-01 | [unsloth #20568](https://github.com/unslothai/unsloth/pull/20568) | The CPU backend now reloads a PiSSA LoRA adapter with the init that made it. | Merged |
 | 2026-12-01 | [unsloth #20562](https://github.com/unslothai/unsloth/pull/20562) | CPU `UnslothTrainer` with `embedding_learning_rate` no longer turns off bfloat16 stochastic rounding. | Merged |
-| 2026-11-30 | [unsloth-zoo #3035](https://github.com/unslothai/unsloth-zoo/pull/3035) | CPU `get_peft_model` now honours `finetune_attention_modules` and `finetune_mlp_modules`, and refuses `qat_scheme`. | Open |
-| 2026-11-30 | [unsloth-zoo #3034](https://github.com/unslothai/unsloth-zoo/pull/3034) | The CPU SFT trainer now truncates at the model's `max_seq_length` when `max_length` is unset. | Open |
-| 2026-11-30 | [unsloth-zoo #3033](https://github.com/unslothai/unsloth-zoo/pull/3033) | Merged export no longer writes DistilBERT's `classifier` head over `pre_classifier.weight` in sharded checkpoints. | Open |
-| 2026-11-30 | [pytorch-lightning #22291](https://github.com/Lightning-AI/pytorch-lightning/pull/22291) | `ModelParallelStrategy` no longer leaves gradient sync off after `no_backward_sync(enabled=False)`. | Open |
-| 2026-11-30 | [unsloth-zoo #3032](https://github.com/unslothai/unsloth-zoo/pull/3032) | `truncation_mode="keep_end"` now keeps the end of raw text rows in `sft_prepare_dataset`. | Open |
 
-_Showing the 18 most recent. Open `index.html` for the full visual dashboard._
+_Showing the 17 most recent. Open `index.html` for the full visual dashboard._
 
 ---
 _Statuses are refreshed straight from the GitHub API, so this page reflects the live state of every pull request._
