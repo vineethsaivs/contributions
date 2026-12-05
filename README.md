@@ -1,12 +1,12 @@
 # Open-source contributions
 
-_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 4, 2026 at 2:50 PM PT_
+_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 5, 2026 at 12:01 PM PT_
 
 | PRs | Merged | Open | Merge rate | Projects | Streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **621** | **295** | **243** | **78%** | **42** | **176 days** |
+| **625** | **295** | **247** | **78%** | **42** | **177 days** |
 
-_2379 GitHub contributions in the last year · 73 in the last 7 days · 574 in the last 30._
+_2385 GitHub contributions in the last year · 69 in the last 7 days · 574 in the last 30._
 
 ## Bug reports
 
@@ -19,6 +19,10 @@ _2379 GitHub contributions in the last year · 73 in the last 7 days · 574 in t
 
 | Date | Project | What | Status |
 |---|---|---|---|
+| 2026-12-05 | [unsloth #21661](https://github.com/unslothai/unsloth/pull/21661) | The CPU backend now repairs byte-level tokenizers on load, so training text keeps its spaces and newlines. | Open |
+| 2026-12-05 | [unsloth #21656](https://github.com/unslothai/unsloth/pull/21656) | With UNSLOTH_GLOBAL_BATCH_SIZE set, default packing no longer leaves a single-GPU epoch run with far fewer optimizer steps. | Open |
+| 2026-12-05 | [unsloth-zoo #3350](https://github.com/unslothai/unsloth-zoo/pull/3350) | On M1/M2, embed_tokens or lm_head trained as a full module no longer turns NaN on the first step. | Open |
+| 2026-12-05 | [unsloth-zoo #3347](https://github.com/unslothai/unsloth-zoo/pull/3347) | With mask_truncated_completions=True the MLX GRPO dapo loss normalizer counts only the tokens the loss keeps, as TRL 1.9+ does. | Open |
 | 2026-12-04 | [unsloth-zoo #3308](https://github.com/unslothai/unsloth-zoo/pull/3308) | With sequence tiling on, output_router_logits returns one [rows, E] router_logits entry per MoE layer again instead of one [tile_rows, E] entry per tile. | Open |
 | 2026-12-04 | [unsloth-zoo #3303](https://github.com/unslothai/unsloth-zoo/pull/3303) | The CPU SFTTrainer tokenizes chat-templated text rows with one BOS and no extra EOS, as the GPU route does, instead of stock TRL's doubled tokens. | Open |
 | 2026-12-04 | [unsloth-zoo #3302](https://github.com/unslothai/unsloth-zoo/pull/3302) | The CPU backend clamps accelerate's gradient accumulation to 1, so each accumulation step on transformers 5.0 to 5.5 no longer trains with gradients 1/GA too small. | Open |
@@ -32,10 +36,6 @@ _2379 GitHub contributions in the last year · 73 in the last 7 days · 574 in t
 | 2026-12-02 | [unsloth-zoo #3190](https://github.com/unslothai/unsloth-zoo/pull/3190) | `train_on_responses_only` no longer trains Phi-4-mini tool results. | Open |
 | 2026-12-02 | [unsloth-zoo #3189](https://github.com/unslothai/unsloth-zoo/pull/3189) | `unsloth_train` now shuffles the training data every epoch instead of reading it in stored order. | Open |
 | 2026-12-02 | [unsloth-zoo #3188](https://github.com/unslothai/unsloth-zoo/pull/3188) | CPU `save_pretrained_gguf` now applies `imatrix_file` instead of silently dropping it. | Open |
-| 2026-12-01 | [unsloth-zoo #3065](https://github.com/unslothai/unsloth-zoo/pull/3065) | MLX `get_peft_model` now refuses `layers_to_transform` and other PEFT options instead of ignoring them. | Open |
-| 2026-12-01 | [unsloth-zoo #3064](https://github.com/unslothai/unsloth-zoo/pull/3064) | MLX `SFTTrainer` eval no longer leaves the longest rows out of `eval_loss`. | Open |
-| 2026-12-01 | [unsloth #20568](https://github.com/unslothai/unsloth/pull/20568) | The CPU backend now reloads a PiSSA LoRA adapter with the init that made it. | Merged |
-| 2026-12-01 | [unsloth #20562](https://github.com/unslothai/unsloth/pull/20562) | CPU `UnslothTrainer` with `embedding_learning_rate` no longer turns off bfloat16 stochastic rounding. | Merged |
 
 _Showing the 17 most recent. Open `index.html` for the full visual dashboard._
 
