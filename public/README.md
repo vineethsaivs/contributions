@@ -1,12 +1,12 @@
 # Open-source contributions
 
-_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 5, 2026 at 12:01 PM PT_
+_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 6, 2026 at 12:06 PM PT_
 
 | PRs | Merged | Open | Merge rate | Projects | Streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **625** | **295** | **247** | **78%** | **42** | **177 days** |
+| **629** | **295** | **251** | **78%** | **42** | **178 days** |
 
-_2385 GitHub contributions in the last year · 69 in the last 7 days · 574 in the last 30._
+_3152 GitHub contributions in the last year · 61 in the last 7 days · 606 in the last 30._
 
 ## Bug reports
 
@@ -19,6 +19,10 @@ _2385 GitHub contributions in the last year · 69 in the last 7 days · 574 in t
 
 | Date | Project | What | Status |
 |---|---|---|---|
+| 2026-12-06 | [unsloth-zoo #3400](https://github.com/unslothai/unsloth-zoo/pull/3400) | On MLX, model.generate(repetition_penalty=...) now penalizes the whole prompt and reply, not just the last 20 tokens. | Open |
+| 2026-12-06 | [unsloth-zoo #3399](https://github.com/unslothai/unsloth-zoo/pull/3399) | On CPU, save_pretrained_gguf(push_to_hub=True) now raises instead of silently exporting a local file only. | Open |
+| 2026-12-06 | [unsloth-zoo #3398](https://github.com/unslothai/unsloth-zoo/pull/3398) | On CPU, the merged and GGUF exports no longer run on every rank of a distributed job. | Open |
+| 2026-12-06 | [unsloth-zoo #3397](https://github.com/unslothai/unsloth-zoo/pull/3397) | On Apple silicon, a LoRA merge into a bf16 or fp16 base no longer returns garbage weights. | Open |
 | 2026-12-05 | [unsloth #21661](https://github.com/unslothai/unsloth/pull/21661) | The CPU backend now repairs byte-level tokenizers on load, so training text keeps its spaces and newlines. | Open |
 | 2026-12-05 | [unsloth #21656](https://github.com/unslothai/unsloth/pull/21656) | With UNSLOTH_GLOBAL_BATCH_SIZE set, default packing no longer leaves a single-GPU epoch run with far fewer optimizer steps. | Open |
 | 2026-12-05 | [unsloth-zoo #3350](https://github.com/unslothai/unsloth-zoo/pull/3350) | On M1/M2, embed_tokens or lm_head trained as a full module no longer turns NaN on the first step. | Open |
@@ -32,10 +36,6 @@ _2385 GitHub contributions in the last year · 69 in the last 7 days · 574 in t
 | 2026-12-03 | [Ray #68806](https://github.com/ray-project/ray/pull/68806) | PB2's Gaussian process learns an observation noise variance again, so noisy rewards no longer collapse its kernel and scatter its suggestions. | Open |
 | 2026-12-03 | [unsloth #21294](https://github.com/unslothai/unsloth/pull/21294) | LoRA GGUF export of GPT-2 (Conv1D) adapters now writes the trained update instead of its transpose. | Open |
 | 2026-12-03 | [unsloth-zoo #3290](https://github.com/unslothai/unsloth-zoo/pull/3290) | MLX GLM-OCR training now gives every image in a row its 3D mRoPE positions, not only the first. | Open |
-| 2026-12-02 | [unsloth-zoo #3191](https://github.com/unslothai/unsloth-zoo/pull/3191) | CPU `save_pretrained_merged(push_to_hub=True)` now uploads instead of only saving locally. | Open |
-| 2026-12-02 | [unsloth-zoo #3190](https://github.com/unslothai/unsloth-zoo/pull/3190) | `train_on_responses_only` no longer trains Phi-4-mini tool results. | Open |
-| 2026-12-02 | [unsloth-zoo #3189](https://github.com/unslothai/unsloth-zoo/pull/3189) | `unsloth_train` now shuffles the training data every epoch instead of reading it in stored order. | Open |
-| 2026-12-02 | [unsloth-zoo #3188](https://github.com/unslothai/unsloth-zoo/pull/3188) | CPU `save_pretrained_gguf` now applies `imatrix_file` instead of silently dropping it. | Open |
 
 _Showing the 17 most recent. Open `index.html` for the full visual dashboard._
 
