@@ -1,12 +1,12 @@
 # Open-source contributions
 
-_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 7, 2026 at 10:44 AM PT_
+_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 8, 2026 at 10:49 AM PT_
 
 | PRs | Merged | Open | Merge rate | Projects | Streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **633** | **301** | **248** | **78%** | **42** | **179 days** |
+| **637** | **303** | **250** | **78%** | **42** | **180 days** |
 
-_3166 GitHub contributions in the last year · 62 in the last 7 days · 613 in the last 30._
+_3174 GitHub contributions in the last year · 63 in the last 7 days · 614 in the last 30._
 
 ## Bug reports
 
@@ -19,6 +19,10 @@ _3166 GitHub contributions in the last year · 62 in the last 7 days · 613 in t
 
 | Date | Project | What | Status |
 |---|---|---|---|
+| 2026-12-08 | [unsloth-zoo #3474](https://github.com/unslothai/unsloth-zoo/pull/3474) | MLX get_peft_model no longer refuses loftq_config = {}, the GPU default, as if it asked for LoftQ. | Open |
+| 2026-12-08 | [unsloth-zoo #3473](https://github.com/unslothai/unsloth-zoo/pull/3473) | MLX from_pretrained now accepts torch dtypes, any-case names and torch_dtype for dtype, and a bad dtype raises the intended ValueError instead of a TypeError. | Open |
+| 2026-12-08 | [unsloth #22260](https://github.com/unslothai/unsloth/pull/22260) | A JSON or JSONL row whose first text field is empty now falls through to the next text field instead of being dropped from the training text. | Open |
+| 2026-12-08 | [unsloth-zoo #3472](https://github.com/unslothai/unsloth-zoo/pull/3472) | On CPU, from_pretrained(rope_scaling=...) no longer crashes on transformers 5: the override keeps the checkpoint's rope_theta and accepts the 'type' spelling. | Open |
 | 2026-12-07 | [unsloth #22074](https://github.com/unslothai/unsloth/pull/22074) | Studio's speculative-decoding drafter used seed 3407 when the run's Random Seed was 0, because 0 was treated as unset. | Open |
 | 2026-12-07 | [unsloth-zoo #3444](https://github.com/unslothai/unsloth-zoo/pull/3444) | get_quant_type now returns the method for a quantization config object (BitsAndBytesConfig and others), as it already did for a dict. | Open |
 | 2026-12-07 | [unsloth-zoo #3443](https://github.com/unslothai/unsloth-zoo/pull/3443) | On CPU, get_peft_model(finetune_last_n_layers=n) now trains adapters on the last n blocks instead of crashing in LoraConfig. | Open |
@@ -31,10 +35,6 @@ _3166 GitHub contributions in the last year · 62 in the last 7 days · 613 in t
 | 2026-12-05 | [unsloth #21656](https://github.com/unslothai/unsloth/pull/21656) | With UNSLOTH_GLOBAL_BATCH_SIZE set, default packing no longer leaves a single-GPU epoch run with far fewer optimizer steps. | Merged |
 | 2026-12-05 | [unsloth-zoo #3350](https://github.com/unslothai/unsloth-zoo/pull/3350) | On M1/M2, embed_tokens or lm_head trained as a full module no longer turns NaN on the first step. | Open |
 | 2026-12-05 | [unsloth-zoo #3347](https://github.com/unslothai/unsloth-zoo/pull/3347) | With mask_truncated_completions=True the MLX GRPO dapo loss normalizer counts only the tokens the loss keeps, as TRL 1.9+ does. | Open |
-| 2026-12-04 | [unsloth-zoo #3308](https://github.com/unslothai/unsloth-zoo/pull/3308) | With sequence tiling on, output_router_logits returns one [rows, E] router_logits entry per MoE layer again instead of one [tile_rows, E] entry per tile. | Open |
-| 2026-12-04 | [unsloth-zoo #3303](https://github.com/unslothai/unsloth-zoo/pull/3303) | The CPU SFTTrainer tokenizes chat-templated text rows with one BOS and no extra EOS, as the GPU route does, instead of stock TRL's doubled tokens. | Open |
-| 2026-12-04 | [unsloth-zoo #3302](https://github.com/unslothai/unsloth-zoo/pull/3302) | The CPU backend clamps accelerate's gradient accumulation to 1, so each accumulation step on transformers 5.0 to 5.5 no longer trains with gradients 1/GA too small. | Open |
-| 2026-12-04 | [unsloth #21424](https://github.com/unslothai/unsloth/pull/21424) | Studio's embedding training counts the last, partial gradient accumulation window of each epoch, so progress and ETA no longer pass 100%. | Merged |
 
 _Showing the 16 most recent. Open `index.html` for the full visual dashboard._
 
