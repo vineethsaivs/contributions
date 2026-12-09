@@ -1,12 +1,12 @@
 # Open-source contributions
 
-_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 8, 2026 at 8:43 PM PT_
+_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 9, 2026 at 8:41 AM PT_
 
 | PRs | Merged | Open | Merge rate | Projects | Streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **640** | **306** | **250** | **78%** | **42** | **180 days** |
+| **643** | **306** | **253** | **78%** | **42** | **181 days** |
 
-_3182 GitHub contributions in the last year · 68 in the last 7 days · 621 in the last 30._
+_3187 GitHub contributions in the last year · 63 in the last 7 days · 610 in the last 30._
 
 ## Bug reports
 
@@ -19,6 +19,9 @@ _3182 GitHub contributions in the last year · 68 in the last 7 days · 621 in t
 
 | Date | Project | What | Status |
 |---|---|---|---|
+| 2026-12-09 | [unsloth-zoo #3521](https://github.com/unslothai/unsloth-zoo/pull/3521) | unsloth_train now treats a logging_steps below 1 as a ratio of the total steps and logging_steps=0 as never, instead of logging every step or raising ZeroDivisionError. | Open |
+| 2026-12-09 | [unsloth-zoo #3520](https://github.com/unslothai/unsloth-zoo/pull/3520) | On CPU, from_pretrained(dtype='Float32') no longer silently loads in bfloat16, and an unknown dtype name raises ValueError. | Open |
+| 2026-12-09 | [unsloth #22447](https://github.com/unslothai/unsloth/pull/22447) | Hermes-3 now gets the ChatML Ollama template and Tulu-3 is no longer given the Llama-3.1 one, so their Modelfiles stop having the wrong prompt format and stop tokens. | Open |
 | 2026-12-08 | [unsloth-zoo #3489](https://github.com/unslothai/unsloth-zoo/pull/3489) | The vLLM max LoRA rank error now names the supported ranks instead of printing a literal placeholder. | Open |
 | 2026-12-08 | [unsloth #22333](https://github.com/unslothai/unsloth/pull/22333) | offload_to_disk keeps its files under temporary_location when the model path is local, instead of ignoring it. | Open |
 | 2026-12-08 | [unsloth #22332](https://github.com/unslothai/unsloth/pull/22332) | The final norm in Gemma and Gemma2 prefill no longer rounds 1 + weight to the half-precision weight dtype, so it matches transformers. | Open |
@@ -34,12 +37,8 @@ _3182 GitHub contributions in the last year · 68 in the last 7 days · 621 in t
 | 2026-12-06 | [unsloth-zoo #3399](https://github.com/unslothai/unsloth-zoo/pull/3399) | On CPU, save_pretrained_gguf(push_to_hub=True) now raises instead of silently exporting a local file only. | Open |
 | 2026-12-06 | [unsloth-zoo #3398](https://github.com/unslothai/unsloth-zoo/pull/3398) | On CPU, the merged and GGUF exports no longer run on every rank of a distributed job. | Open |
 | 2026-12-06 | [unsloth-zoo #3397](https://github.com/unslothai/unsloth-zoo/pull/3397) | On Apple silicon, a LoRA merge into a bf16 or fp16 base no longer returns garbage weights. | Open |
-| 2026-12-05 | [unsloth #21661](https://github.com/unslothai/unsloth/pull/21661) | The CPU backend now repairs byte-level tokenizers on load, so training text keeps its spaces and newlines. | Merged |
-| 2026-12-05 | [unsloth #21656](https://github.com/unslothai/unsloth/pull/21656) | With UNSLOTH_GLOBAL_BATCH_SIZE set, default packing no longer leaves a single-GPU epoch run with far fewer optimizer steps. | Merged |
-| 2026-12-05 | [unsloth-zoo #3350](https://github.com/unslothai/unsloth-zoo/pull/3350) | On M1/M2, embed_tokens or lm_head trained as a full module no longer turns NaN on the first step. | Open |
-| 2026-12-05 | [unsloth-zoo #3347](https://github.com/unslothai/unsloth-zoo/pull/3347) | With mask_truncated_completions=True the MLX GRPO dapo loss normalizer counts only the tokens the loss keeps, as TRL 1.9+ does. | Open |
 
-_Showing the 19 most recent. Open `index.html` for the full visual dashboard._
+_Showing the 18 most recent. Open `index.html` for the full visual dashboard._
 
 ---
 _Statuses are refreshed straight from the GitHub API, so this page reflects the live state of every pull request._
