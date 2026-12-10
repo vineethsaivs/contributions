@@ -1,12 +1,12 @@
 # Open-source contributions
 
-_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 9, 2026 at 8:41 AM PT_
+_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 10, 2026 at 10:15 AM PT_
 
 | PRs | Merged | Open | Merge rate | Projects | Streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **643** | **306** | **253** | **78%** | **42** | **181 days** |
+| **646** | **306** | **256** | **78%** | **42** | **182 days** |
 
-_3187 GitHub contributions in the last year · 63 in the last 7 days · 610 in the last 30._
+_3194 GitHub contributions in the last year · 61 in the last 7 days · 610 in the last 30._
 
 ## Bug reports
 
@@ -19,6 +19,9 @@ _3187 GitHub contributions in the last year · 63 in the last 7 days · 610 in t
 
 | Date | Project | What | Status |
 |---|---|---|---|
+| 2026-12-10 | [flax #5684](https://github.com/google/flax/pull/5684) | nnx.dot_product_attention with is_causal=True now accepts a broadcast key padding mask [batch, 1, 1, kv_len] on the module path, as the jax.nn path already did. | Open |
+| 2026-12-10 | [tunix #3704](https://github.com/google/tunix/pull/3704) | Beam search with return_logits=True now returns each row's logits as (length, vocab) instead of one flat vector. | Open |
+| 2026-12-10 | [unsloth #22636](https://github.com/unslothai/unsloth/pull/22636) | to_sharegpt read {col:>5} and {col!r} in merged_prompt as columns named 'col:>5' and 'col!r' and raised KeyError; it now takes the name up to the first ! or :. | Open |
 | 2026-12-09 | [unsloth-zoo #3521](https://github.com/unslothai/unsloth-zoo/pull/3521) | unsloth_train now treats a logging_steps below 1 as a ratio of the total steps and logging_steps=0 as never, instead of logging every step or raising ZeroDivisionError. | Open |
 | 2026-12-09 | [unsloth-zoo #3520](https://github.com/unslothai/unsloth-zoo/pull/3520) | On CPU, from_pretrained(dtype='Float32') no longer silently loads in bfloat16, and an unknown dtype name raises ValueError. | Open |
 | 2026-12-09 | [unsloth #22447](https://github.com/unslothai/unsloth/pull/22447) | Hermes-3 now gets the ChatML Ollama template and Tulu-3 is no longer given the Llama-3.1 one, so their Modelfiles stop having the wrong prompt format and stop tokens. | Open |
@@ -33,12 +36,8 @@ _3187 GitHub contributions in the last year · 63 in the last 7 days · 610 in t
 | 2026-12-07 | [unsloth-zoo #3444](https://github.com/unslothai/unsloth-zoo/pull/3444) | get_quant_type now returns the method for a quantization config object (BitsAndBytesConfig and others), as it already did for a dict. | Open |
 | 2026-12-07 | [unsloth-zoo #3443](https://github.com/unslothai/unsloth-zoo/pull/3443) | On CPU, get_peft_model(finetune_last_n_layers=n) now trains adapters on the last n blocks instead of crashing in LoraConfig. | Open |
 | 2026-12-07 | [unsloth-zoo #3442](https://github.com/unslothai/unsloth-zoo/pull/3442) | On CPU, save_pretrained_gguf(save_method='lora') now refuses instead of silently exporting the full merged model. | Open |
-| 2026-12-06 | [unsloth-zoo #3400](https://github.com/unslothai/unsloth-zoo/pull/3400) | On MLX, model.generate(repetition_penalty=...) now penalizes the whole prompt and reply, not just the last 20 tokens. | Open |
-| 2026-12-06 | [unsloth-zoo #3399](https://github.com/unslothai/unsloth-zoo/pull/3399) | On CPU, save_pretrained_gguf(push_to_hub=True) now raises instead of silently exporting a local file only. | Open |
-| 2026-12-06 | [unsloth-zoo #3398](https://github.com/unslothai/unsloth-zoo/pull/3398) | On CPU, the merged and GGUF exports no longer run on every rank of a distributed job. | Open |
-| 2026-12-06 | [unsloth-zoo #3397](https://github.com/unslothai/unsloth-zoo/pull/3397) | On Apple silicon, a LoRA merge into a bf16 or fp16 base no longer returns garbage weights. | Open |
 
-_Showing the 18 most recent. Open `index.html` for the full visual dashboard._
+_Showing the 17 most recent. Open `index.html` for the full visual dashboard._
 
 ---
 _Statuses are refreshed straight from the GitHub API, so this page reflects the live state of every pull request._
