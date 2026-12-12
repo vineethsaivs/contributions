@@ -1,12 +1,12 @@
 # Open-source contributions
 
-_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 12, 2026 at 11:48 AM PT_
+_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 12, 2026 at 12:22 PM PT_
 
 | PRs | Merged | Open | Merge rate | Projects | Streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **649** | **309** | **256** | **79%** | **42** | **184 days** |
+| **652** | **309** | **259** | **79%** | **42** | **184 days** |
 
-_3212 GitHub contributions in the last year · 60 in the last 7 days · 528 in the last 30._
+_3217 GitHub contributions in the last year · 65 in the last 7 days · 533 in the last 30._
 
 ## Bug reports
 
@@ -19,6 +19,9 @@ _3212 GitHub contributions in the last year · 60 in the last 7 days · 528 in t
 
 | Date | Project | What | Status |
 |---|---|---|---|
+| 2026-12-12 | [tunix #3750](https://github.com/google/tunix/pull/3750) | copy.copy, copy.deepcopy and pickle of a TokenizerAdapter work instead of raising RecursionError. | Open |
+| 2026-12-12 | [tunix #3749](https://github.com/google/tunix/pull/3749) | SequenceRewardManager and AgenticSequenceRewardManager accept a functools.partial or a callable object as a reward fn. | Open |
+| 2026-12-12 | [flax #5689](https://github.com/google/flax/pull/5689) | copy.deepcopy of an nnx Variable, or of nnx.state(model), now returns Variables instead of bare arrays. | Open |
 | 2026-12-11 | [flax #5685](https://github.com/google/flax/pull/5685) | nnx.GRUCell, OptimizedLSTMCell and SimpleCell now build with param_dtype bfloat16 or float16, as LSTMCell already did. | Open |
 | 2026-12-11 | [tunix #3730](https://github.com/google/tunix/pull/3730) | The progress bar keeps its metrics when metrics_prefix contains an underscore (for example my_run). | Open |
 | 2026-12-11 | [unsloth-zoo #3628](https://github.com/unslothai/unsloth-zoo/pull/3628) | smart_resize no longer returns a zero dimension for a very thin image under a small max_pixels, so fetch_image stops failing in PIL. | Open |
@@ -36,7 +39,7 @@ _3212 GitHub contributions in the last year · 60 in the last 7 days · 528 in t
 | 2026-12-08 | [unsloth #22260](https://github.com/unslothai/unsloth/pull/22260) | A JSON or JSONL row whose first text field is empty now falls through to the next text field instead of being dropped from the training text. | Merged |
 | 2026-12-08 | [unsloth-zoo #3472](https://github.com/unslothai/unsloth-zoo/pull/3472) | On CPU, from_pretrained(rope_scaling=...) no longer crashes on transformers 5: the override keeps the checkpoint's rope_theta and accepts the 'type' spelling. | Open |
 
-_Showing the 16 most recent. Open `index.html` for the full visual dashboard._
+_Showing the 19 most recent. Open `index.html` for the full visual dashboard._
 
 ---
 _Statuses are refreshed straight from the GitHub API, so this page reflects the live state of every pull request._
