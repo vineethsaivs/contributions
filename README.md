@@ -1,12 +1,12 @@
 # Open-source contributions
 
-_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 13, 2026 at 12:48 PM PT_
+_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 14, 2026 at 11:10 AM PT_
 
 | PRs | Merged | Open | Merge rate | Projects | Streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **655** | **309** | **262** | **79%** | **42** | **185 days** |
+| **658** | **309** | **264** | **78%** | **42** | **186 days** |
 
-_3228 GitHub contributions in the last year · 67 in the last 7 days · 537 in the last 30._
+_3253 GitHub contributions in the last year · 81 in the last 7 days · 555 in the last 30._
 
 ## Bug reports
 
@@ -19,6 +19,9 @@ _3228 GitHub contributions in the last year · 67 in the last 7 days · 537 in t
 
 | Date | Project | What | Status |
 |---|---|---|---|
+| 2026-12-14 | [unsloth-zoo #3761](https://github.com/unslothai/unsloth-zoo/pull/3761) | With save_total_limit=1 the MLX trainer keeps a single checkpoint when the best checkpoint is also the newest, as HF does. | Open |
+| 2026-12-14 | [unsloth #23564](https://github.com/unslothai/unsloth/pull/23564) | unsloth train rejects a negative learning rate, batch_size 0, lora_r 0, lora_dropout 1.5 and similar out-of-range numbers with exit 2, as the Studio API does. | Open |
+| 2026-12-14 | [unsloth-zoo #3760](https://github.com/unslothai/unsloth-zoo/pull/3760) | FastCPUModel.get_peft_model treats loftq_config = {}, the GPU default for no LoftQ, as no LoftQ, so stacked MoE expert LoRA is no longer blocked. | Open |
 | 2026-12-13 | [tunix #3758](https://github.com/google/tunix/pull/3758) | parse_mesh_config raises its documented ValueError, not a raw SyntaxError, for a mesh string with an unclosed bracket. | Open |
 | 2026-12-13 | [flax #5691](https://github.com/google/flax/pull/5691) | del l[i], l.pop(i) and del l[a:b] on an nnx.List no longer leave a stale copy of the last item behind. | Open |
 | 2026-12-13 | [tunix #3757](https://github.com/google/tunix/pull/3757) | TokenizerAdapter.apply_chat_template keeps multimodal list content as parts and accepts a message with no content key. | Open |
@@ -34,15 +37,8 @@ _3228 GitHub contributions in the last year · 67 in the last 7 days · 537 in t
 | 2026-12-09 | [unsloth-zoo #3521](https://github.com/unslothai/unsloth-zoo/pull/3521) | unsloth_train now treats a logging_steps below 1 as a ratio of the total steps and logging_steps=0 as never, instead of logging every step or raising ZeroDivisionError. | Open |
 | 2026-12-09 | [unsloth-zoo #3520](https://github.com/unslothai/unsloth-zoo/pull/3520) | On CPU, from_pretrained(dtype='Float32') no longer silently loads in bfloat16, and an unknown dtype name raises ValueError. | Open |
 | 2026-12-09 | [unsloth #22447](https://github.com/unslothai/unsloth/pull/22447) | Hermes-3 now gets the ChatML Ollama template and Tulu-3 is no longer given the Llama-3.1 one, so their Modelfiles stop having the wrong prompt format and stop tokens. | Open |
-| 2026-12-08 | [unsloth-zoo #3489](https://github.com/unslothai/unsloth-zoo/pull/3489) | The vLLM max LoRA rank error now names the supported ranks instead of printing a literal placeholder. | Open |
-| 2026-12-08 | [unsloth #22333](https://github.com/unslothai/unsloth/pull/22333) | offload_to_disk keeps its files under temporary_location when the model path is local, instead of ignoring it. | Open |
-| 2026-12-08 | [unsloth #22332](https://github.com/unslothai/unsloth/pull/22332) | The final norm in Gemma and Gemma2 prefill no longer rounds 1 + weight to the half-precision weight dtype, so it matches transformers. | Open |
-| 2026-12-08 | [unsloth-zoo #3474](https://github.com/unslothai/unsloth-zoo/pull/3474) | MLX get_peft_model no longer refuses loftq_config = {}, the GPU default, as if it asked for LoftQ. | Open |
-| 2026-12-08 | [unsloth-zoo #3473](https://github.com/unslothai/unsloth-zoo/pull/3473) | MLX from_pretrained now accepts torch dtypes, any-case names and torch_dtype for dtype, and a bad dtype raises the intended ValueError instead of a TypeError. | Open |
-| 2026-12-08 | [unsloth #22260](https://github.com/unslothai/unsloth/pull/22260) | A JSON or JSONL row whose first text field is empty now falls through to the next text field instead of being dropped from the training text. | Merged |
-| 2026-12-08 | [unsloth-zoo #3472](https://github.com/unslothai/unsloth-zoo/pull/3472) | On CPU, from_pretrained(rope_scaling=...) no longer crashes on transformers 5: the override keeps the checkpoint's rope_theta and accepts the 'type' spelling. | Open |
 
-_Showing the 22 most recent. Open `index.html` for the full visual dashboard._
+_Showing the 18 most recent. Open `index.html` for the full visual dashboard._
 
 ---
 _Statuses are refreshed straight from the GitHub API, so this page reflects the live state of every pull request._
