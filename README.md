@@ -1,12 +1,12 @@
 # Open-source contributions
 
-_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 14, 2026 at 9:11 PM PT_
+_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 15, 2026 at 9:24 AM PT_
 
 | PRs | Merged | Open | Merge rate | Projects | Streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **658** | **329** | **241** | **79%** | **42** | **186 days** |
+| **661** | **329** | **244** | **79%** | **42** | **187 days** |
 
-_3262 GitHub contributions in the last year · 89 in the last 7 days · 563 in the last 30._
+_3267 GitHub contributions in the last year · 83 in the last 7 days · 548 in the last 30._
 
 ## Bug reports
 
@@ -19,6 +19,9 @@ _3262 GitHub contributions in the last year · 89 in the last 7 days · 563 in t
 
 | Date | Project | What | Status |
 |---|---|---|---|
+| 2026-12-15 | [unsloth-zoo #3793](https://github.com/unslothai/unsloth-zoo/pull/3793) | MLX get_peft_model raises a clear ValueError for r=0, a negative r or a non-integer r, as the CPU path does. | Open |
+| 2026-12-15 | [unsloth-zoo #3792](https://github.com/unslothai/unsloth-zoo/pull/3792) | On the MLX trainer, report_to wandb names the run from run_name and report_to tensorboard writes to logging_dir. | Open |
+| 2026-12-15 | [unsloth #23708](https://github.com/unslothai/unsloth/pull/23708) | Studio's audio training path uses warmup_ratio when no warmup_steps is given, as the text, embedding, decision and MLX paths do. | Open |
 | 2026-12-14 | [unsloth-zoo #3761](https://github.com/unslothai/unsloth-zoo/pull/3761) | With save_total_limit=1 the MLX trainer keeps a single checkpoint when the best checkpoint is also the newest, as HF does. | Open |
 | 2026-12-14 | [unsloth #23564](https://github.com/unslothai/unsloth/pull/23564) | unsloth train rejects a negative learning rate, batch_size 0, lora_r 0, lora_dropout 1.5 and similar out-of-range numbers with exit 2, as the Studio API does. | Open |
 | 2026-12-14 | [unsloth-zoo #3760](https://github.com/unslothai/unsloth-zoo/pull/3760) | FastCPUModel.get_peft_model treats loftq_config = {}, the GPU default for no LoftQ, as no LoftQ, so stacked MoE expert LoRA is no longer blocked. | Open |
@@ -34,9 +37,6 @@ _3262 GitHub contributions in the last year · 89 in the last 7 days · 563 in t
 | 2026-12-10 | [flax #5684](https://github.com/google/flax/pull/5684) | nnx.dot_product_attention with is_causal=True now accepts a broadcast key padding mask [batch, 1, 1, kv_len] on the module path, as the jax.nn path already did. | Open |
 | 2026-12-10 | [tunix #3704](https://github.com/google/tunix/pull/3704) | Beam search with return_logits=True now returns each row's logits as (length, vocab) instead of one flat vector. | Open |
 | 2026-12-10 | [unsloth #22636](https://github.com/unslothai/unsloth/pull/22636) | to_sharegpt read {col:>5} and {col!r} in merged_prompt as columns named 'col:>5' and 'col!r' and raised KeyError; it now takes the name up to the first ! or :. | Open |
-| 2026-12-09 | [unsloth-zoo #3521](https://github.com/unslothai/unsloth-zoo/pull/3521) | unsloth_train now treats a logging_steps below 1 as a ratio of the total steps and logging_steps=0 as never, instead of logging every step or raising ZeroDivisionError. | Open |
-| 2026-12-09 | [unsloth-zoo #3520](https://github.com/unslothai/unsloth-zoo/pull/3520) | On CPU, from_pretrained(dtype='Float32') no longer silently loads in bfloat16, and an unknown dtype name raises ValueError. | Open |
-| 2026-12-09 | [unsloth #22447](https://github.com/unslothai/unsloth/pull/22447) | Hermes-3 now gets the ChatML Ollama template and Tulu-3 is no longer given the Llama-3.1 one, so their Modelfiles stop having the wrong prompt format and stop tokens. | Open |
 
 _Showing the 18 most recent. Open `index.html` for the full visual dashboard._
 
