@@ -1,12 +1,12 @@
 # Open-source contributions
 
-_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 15, 2026 at 9:24 AM PT_
+_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 16, 2026 at 10:59 AM PT_
 
 | PRs | Merged | Open | Merge rate | Projects | Streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **661** | **329** | **244** | **79%** | **42** | **187 days** |
+| **664** | **329** | **247** | **79%** | **42** | **188 days** |
 
-_3267 GitHub contributions in the last year · 83 in the last 7 days · 548 in the last 30._
+_3274 GitHub contributions in the last year · 84 in the last 7 days · 535 in the last 30._
 
 ## Bug reports
 
@@ -19,6 +19,9 @@ _3267 GitHub contributions in the last year · 83 in the last 7 days · 548 in t
 
 | Date | Project | What | Status |
 |---|---|---|---|
+| 2026-12-16 | [unsloth #24004](https://github.com/unslothai/unsloth/pull/24004) | RawTextDataLoader tokenized chunks start with BOS, so continued pretraining no longer trains without it. | Open |
+| 2026-12-16 | [unsloth #24002](https://github.com/unslothai/unsloth/pull/24002) | Studio keeps the system prompt of datasets that name the column system_prompt or system_instruction. | Open |
+| 2026-12-16 | [unsloth-zoo #3881](https://github.com/unslothai/unsloth-zoo/pull/3881) | MLX get_peft_model skips wrapping when the model already has LoRA adapters, so a reloaded adapter can be trained and saved again. | Open |
 | 2026-12-15 | [unsloth-zoo #3793](https://github.com/unslothai/unsloth-zoo/pull/3793) | MLX get_peft_model raises a clear ValueError for r=0, a negative r or a non-integer r, as the CPU path does. | Open |
 | 2026-12-15 | [unsloth-zoo #3792](https://github.com/unslothai/unsloth-zoo/pull/3792) | On the MLX trainer, report_to wandb names the run from run_name and report_to tensorboard writes to logging_dir. | Open |
 | 2026-12-15 | [unsloth #23708](https://github.com/unslothai/unsloth/pull/23708) | Studio's audio training path uses warmup_ratio when no warmup_steps is given, as the text, embedding, decision and MLX paths do. | Open |
@@ -34,9 +37,6 @@ _3267 GitHub contributions in the last year · 83 in the last 7 days · 548 in t
 | 2026-12-11 | [flax #5685](https://github.com/google/flax/pull/5685) | nnx.GRUCell, OptimizedLSTMCell and SimpleCell now build with param_dtype bfloat16 or float16, as LSTMCell already did. | Open |
 | 2026-12-11 | [tunix #3730](https://github.com/google/tunix/pull/3730) | The progress bar keeps its metrics when metrics_prefix contains an underscore (for example my_run). | Open |
 | 2026-12-11 | [unsloth-zoo #3628](https://github.com/unslothai/unsloth-zoo/pull/3628) | smart_resize no longer returns a zero dimension for a very thin image under a small max_pixels, so fetch_image stops failing in PIL. | Open |
-| 2026-12-10 | [flax #5684](https://github.com/google/flax/pull/5684) | nnx.dot_product_attention with is_causal=True now accepts a broadcast key padding mask [batch, 1, 1, kv_len] on the module path, as the jax.nn path already did. | Open |
-| 2026-12-10 | [tunix #3704](https://github.com/google/tunix/pull/3704) | Beam search with return_logits=True now returns each row's logits as (length, vocab) instead of one flat vector. | Open |
-| 2026-12-10 | [unsloth #22636](https://github.com/unslothai/unsloth/pull/22636) | to_sharegpt read {col:>5} and {col!r} in merged_prompt as columns named 'col:>5' and 'col!r' and raised KeyError; it now takes the name up to the first ! or :. | Open |
 
 _Showing the 18 most recent. Open `index.html` for the full visual dashboard._
 
