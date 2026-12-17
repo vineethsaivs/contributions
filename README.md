@@ -1,12 +1,12 @@
 # Open-source contributions
 
-_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 16, 2026 at 9:09 PM PT_
+_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 17, 2026 at 9:02 AM PT_
 
 | PRs | Merged | Open | Merge rate | Projects | Streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **664** | **329** | **247** | **79%** | **42** | **188 days** |
+| **667** | **333** | **246** | **79%** | **42** | **189 days** |
 
-_3278 GitHub contributions in the last year · 88 in the last 7 days · 539 in the last 30._
+_3289 GitHub contributions in the last year · 87 in the last 7 days · 525 in the last 30._
 
 ## Bug reports
 
@@ -19,12 +19,15 @@ _3278 GitHub contributions in the last year · 88 in the last 7 days · 539 in t
 
 | Date | Project | What | Status |
 |---|---|---|---|
-| 2026-12-16 | [unsloth #24004](https://github.com/unslothai/unsloth/pull/24004) | RawTextDataLoader tokenized chunks start with BOS, so continued pretraining no longer trains without it. | Open |
-| 2026-12-16 | [unsloth #24002](https://github.com/unslothai/unsloth/pull/24002) | Studio keeps the system prompt of datasets that name the column system_prompt or system_instruction. | Open |
+| 2026-12-17 | [unsloth #24220](https://github.com/unslothai/unsloth/pull/24220) | Studio GRPO progress shows the step total TRL actually runs, not one step too many per epoch. | Open |
+| 2026-12-17 | [unsloth #24219](https://github.com/unslothai/unsloth/pull/24219) | Studio GRPO numeric_match scores -$5 and the Unicode minus as negative numbers instead of positive ones. | Open |
+| 2026-12-17 | [unsloth #24216](https://github.com/unslothai/unsloth/pull/24216) | Studio GRPO and DPO, ORPO and KTO datasets with User, Assistant or System roles are read the same as lowercase ones. | Open |
+| 2026-12-16 | [unsloth #24004](https://github.com/unslothai/unsloth/pull/24004) | RawTextDataLoader tokenized chunks start with BOS, so continued pretraining no longer trains without it. | Merged |
+| 2026-12-16 | [unsloth #24002](https://github.com/unslothai/unsloth/pull/24002) | Studio keeps the system prompt of datasets that name the column system_prompt or system_instruction. | Merged |
 | 2026-12-16 | [unsloth-zoo #3881](https://github.com/unslothai/unsloth-zoo/pull/3881) | MLX get_peft_model skips wrapping when the model already has LoRA adapters, so a reloaded adapter can be trained and saved again. | Open |
 | 2026-12-15 | [unsloth-zoo #3793](https://github.com/unslothai/unsloth-zoo/pull/3793) | MLX get_peft_model raises a clear ValueError for r=0, a negative r or a non-integer r, as the CPU path does. | Open |
 | 2026-12-15 | [unsloth-zoo #3792](https://github.com/unslothai/unsloth-zoo/pull/3792) | On the MLX trainer, report_to wandb names the run from run_name and report_to tensorboard writes to logging_dir. | Open |
-| 2026-12-15 | [unsloth #23708](https://github.com/unslothai/unsloth/pull/23708) | Studio's audio training path uses warmup_ratio when no warmup_steps is given, as the text, embedding, decision and MLX paths do. | Open |
+| 2026-12-15 | [unsloth #23708](https://github.com/unslothai/unsloth/pull/23708) | Studio's audio training path uses warmup_ratio when no warmup_steps is given, as the text, embedding, decision and MLX paths do. | Merged |
 | 2026-12-14 | [unsloth-zoo #3761](https://github.com/unslothai/unsloth-zoo/pull/3761) | With save_total_limit=1 the MLX trainer keeps a single checkpoint when the best checkpoint is also the newest, as HF does. | Open |
 | 2026-12-14 | [unsloth #23564](https://github.com/unslothai/unsloth/pull/23564) | unsloth train rejects a negative learning rate, batch_size 0, lora_r 0, lora_dropout 1.5 and similar out-of-range numbers with exit 2, as the Studio API does. | Open |
 | 2026-12-14 | [unsloth-zoo #3760](https://github.com/unslothai/unsloth-zoo/pull/3760) | FastCPUModel.get_peft_model treats loftq_config = {}, the GPU default for no LoftQ, as no LoftQ, so stacked MoE expert LoRA is no longer blocked. | Open |
@@ -34,9 +37,6 @@ _3278 GitHub contributions in the last year · 88 in the last 7 days · 539 in t
 | 2026-12-12 | [tunix #3750](https://github.com/google/tunix/pull/3750) | copy.copy, copy.deepcopy and pickle of a TokenizerAdapter work instead of raising RecursionError. | Open |
 | 2026-12-12 | [tunix #3749](https://github.com/google/tunix/pull/3749) | SequenceRewardManager and AgenticSequenceRewardManager accept a functools.partial or a callable object as a reward fn. | Open |
 | 2026-12-12 | [flax #5689](https://github.com/google/flax/pull/5689) | copy.deepcopy of an nnx Variable, or of nnx.state(model), now returns Variables instead of bare arrays. | Open |
-| 2026-12-11 | [flax #5685](https://github.com/google/flax/pull/5685) | nnx.GRUCell, OptimizedLSTMCell and SimpleCell now build with param_dtype bfloat16 or float16, as LSTMCell already did. | Open |
-| 2026-12-11 | [tunix #3730](https://github.com/google/tunix/pull/3730) | The progress bar keeps its metrics when metrics_prefix contains an underscore (for example my_run). | Open |
-| 2026-12-11 | [unsloth-zoo #3628](https://github.com/unslothai/unsloth-zoo/pull/3628) | smart_resize no longer returns a zero dimension for a very thin image under a small max_pixels, so fetch_image stops failing in PIL. | Open |
 
 _Showing the 18 most recent. Open `index.html` for the full visual dashboard._
 
