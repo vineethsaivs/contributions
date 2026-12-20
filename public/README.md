@@ -1,12 +1,12 @@
 # Open-source contributions
 
-_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 19, 2026 at 9:52 AM PT_
+_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 20, 2026 at 11:33 AM PT_
 
 | PRs | Merged | Open | Merge rate | Projects | Streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **673** | **358** | **223** | **80%** | **42** | **191 days** |
+| **676** | **358** | **226** | **80%** | **42** | **192 days** |
 
-_3348 GitHub contributions in the last year · 129 in the last 7 days · 503 in the last 30._
+_3353 GitHub contributions in the last year · 118 in the last 7 days · 500 in the last 30._
 
 ## Bug reports
 
@@ -19,6 +19,9 @@ _3348 GitHub contributions in the last year · 129 in the last 7 days · 503 in 
 
 | Date | Project | What | Status |
 |---|---|---|---|
+| 2026-12-20 | [unsloth #24701](https://github.com/unslothai/unsloth/pull/24701) | Studio SFT no longer drops turns whose role is written human or gpt. | Open |
+| 2026-12-20 | [unsloth #24700](https://github.com/unslothai/unsloth/pull/24700) | Studio preference runs on Alpaca-style rows now train on the instruction together with its input text. | Open |
+| 2026-12-20 | [unsloth-zoo #4003](https://github.com/unslothai/unsloth-zoo/pull/4003) | An MLX adapter with LoRA on lm_head can be reloaded and trained further instead of raising or training nothing. | Open |
 | 2026-12-19 | [unsloth #24585](https://github.com/unslothai/unsloth/pull/24585) | Studio preference runs on tool-calling data now train on the tool calls instead of dropping them. | Open |
 | 2026-12-19 | [unsloth-zoo #4000](https://github.com/unslothai/unsloth-zoo/pull/4000) | Norm layers a PEFT adapter was saved to train now keep training when the adapter is continued on MLX. | Open |
 | 2026-12-19 | [unsloth-zoo #3999](https://github.com/unslothai/unsloth-zoo/pull/3999) | Continuing a PEFT adapter with a trained embedding or head on an M1 or M2 Mac no longer turns those matrices into nan on the first step. | Open |
@@ -34,9 +37,6 @@ _3348 GitHub contributions in the last year · 129 in the last 7 days · 503 in 
 | 2026-12-15 | [unsloth-zoo #3793](https://github.com/unslothai/unsloth-zoo/pull/3793) | MLX get_peft_model raises a clear ValueError for r=0, a negative r or a non-integer r, as the CPU path does. | Merged |
 | 2026-12-15 | [unsloth-zoo #3792](https://github.com/unslothai/unsloth-zoo/pull/3792) | On the MLX trainer, report_to wandb names the run from run_name and report_to tensorboard writes to logging_dir. | Merged |
 | 2026-12-15 | [unsloth #23708](https://github.com/unslothai/unsloth/pull/23708) | Studio's audio training path uses warmup_ratio when no warmup_steps is given, as the text, embedding, decision and MLX paths do. | Merged |
-| 2026-12-14 | [unsloth-zoo #3761](https://github.com/unslothai/unsloth-zoo/pull/3761) | With save_total_limit=1 the MLX trainer keeps a single checkpoint when the best checkpoint is also the newest, as HF does. | Merged |
-| 2026-12-14 | [unsloth #23564](https://github.com/unslothai/unsloth/pull/23564) | unsloth train rejects a negative learning rate, batch_size 0, lora_r 0, lora_dropout 1.5 and similar out-of-range numbers with exit 2, as the Studio API does. | Merged |
-| 2026-12-14 | [unsloth-zoo #3760](https://github.com/unslothai/unsloth-zoo/pull/3760) | FastCPUModel.get_peft_model treats loftq_config = {}, the GPU default for no LoftQ, as no LoftQ, so stacked MoE expert LoRA is no longer blocked. | Merged |
 
 _Showing the 18 most recent. Open `index.html` for the full visual dashboard._
 
