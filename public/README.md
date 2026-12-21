@@ -1,12 +1,12 @@
 # Open-source contributions
 
-_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 20, 2026 at 11:56 AM PT_
+_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 21, 2026 at 10:46 AM PT_
 
 | PRs | Merged | Open | Merge rate | Projects | Streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **676** | **358** | **226** | **80%** | **42** | **192 days** |
+| **679** | **358** | **229** | **80%** | **42** | **193 days** |
 
-_3359 GitHub contributions in the last year · 124 in the last 7 days · 506 in the last 30._
+_3366 GitHub contributions in the last year · 103 in the last 7 days · 476 in the last 30._
 
 ## Bug reports
 
@@ -19,6 +19,9 @@ _3359 GitHub contributions in the last year · 124 in the last 7 days · 506 in 
 
 | Date | Project | What | Status |
 |---|---|---|---|
+| 2026-12-21 | [unsloth-zoo #4021](https://github.com/unslothai/unsloth-zoo/pull/4021) | Models saved or pushed by Unsloth's CPU backend ship a left-padded tokenizer for batched generation, as on GPU. | Open |
+| 2026-12-21 | [unsloth #24836](https://github.com/unslothai/unsloth/pull/24836) | Studio's TensorBoard logs land in the run's TensorBoard folder again instead of output_dir/runs. | Open |
+| 2026-12-21 | [unsloth #24834](https://github.com/unslothai/unsloth/pull/24834) | Studio GRPO rewards correct answers on QA datasets that list several accepted answers. | Open |
 | 2026-12-20 | [unsloth #24701](https://github.com/unslothai/unsloth/pull/24701) | Studio SFT no longer drops turns whose role is written human or gpt. | Open |
 | 2026-12-20 | [unsloth #24700](https://github.com/unslothai/unsloth/pull/24700) | Studio preference runs on Alpaca-style rows now train on the instruction together with its input text. | Open |
 | 2026-12-20 | [unsloth-zoo #4003](https://github.com/unslothai/unsloth-zoo/pull/4003) | An MLX adapter with LoRA on lm_head can be reloaded and trained further instead of raising or training nothing. | Open |
@@ -34,9 +37,6 @@ _3359 GitHub contributions in the last year · 124 in the last 7 days · 506 in 
 | 2026-12-16 | [unsloth #24004](https://github.com/unslothai/unsloth/pull/24004) | RawTextDataLoader tokenized chunks start with BOS, so continued pretraining no longer trains without it. | Merged |
 | 2026-12-16 | [unsloth #24002](https://github.com/unslothai/unsloth/pull/24002) | Studio keeps the system prompt of datasets that name the column system_prompt or system_instruction. | Merged |
 | 2026-12-16 | [unsloth-zoo #3881](https://github.com/unslothai/unsloth-zoo/pull/3881) | MLX get_peft_model skips wrapping when the model already has LoRA adapters, so a reloaded adapter can be trained and saved again. | Merged |
-| 2026-12-15 | [unsloth-zoo #3793](https://github.com/unslothai/unsloth-zoo/pull/3793) | MLX get_peft_model raises a clear ValueError for r=0, a negative r or a non-integer r, as the CPU path does. | Merged |
-| 2026-12-15 | [unsloth-zoo #3792](https://github.com/unslothai/unsloth-zoo/pull/3792) | On the MLX trainer, report_to wandb names the run from run_name and report_to tensorboard writes to logging_dir. | Merged |
-| 2026-12-15 | [unsloth #23708](https://github.com/unslothai/unsloth/pull/23708) | Studio's audio training path uses warmup_ratio when no warmup_steps is given, as the text, embedding, decision and MLX paths do. | Merged |
 
 _Showing the 18 most recent. Open `index.html` for the full visual dashboard._
 
