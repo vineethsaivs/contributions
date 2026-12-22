@@ -1,12 +1,12 @@
 # Open-source contributions
 
-_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 22, 2026 at 11:37 AM PT_
+_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 22, 2026 at 2:13 PM PT_
 
 | PRs | Merged | Open | Merge rate | Projects | Streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **682** | **359** | **231** | **80%** | **42** | **194 days** |
+| **682** | **365** | **225** | **80%** | **42** | **194 days** |
 
-_3380 GitHub contributions in the last year · 109 in the last 7 days · 464 in the last 30._
+_3388 GitHub contributions in the last year · 117 in the last 7 days · 472 in the last 30._
 
 ## Bug reports
 
@@ -22,12 +22,12 @@ _3380 GitHub contributions in the last year · 109 in the last 7 days · 464 in 
 | 2026-12-22 | [unsloth #25073](https://github.com/unslothai/unsloth/pull/25073) | NEFTune works again on packed SFT batches, which Unsloth builds by default. | Open |
 | 2026-12-22 | [unsloth-zoo #4061](https://github.com/unslothai/unsloth-zoo/pull/4061) | LoRA with dropout on a Mac trains on the gradient of the loss it computed, also with gradient checkpointing on (the default). | Open |
 | 2026-12-22 | [unsloth-zoo #4058](https://github.com/unslothai/unsloth-zoo/pull/4058) | Distilling into a float16 student on a Mac trains on the real gradient instead of one that is mostly zeros. | Open |
-| 2026-12-21 | [unsloth-zoo #4021](https://github.com/unslothai/unsloth-zoo/pull/4021) | Models saved or pushed by Unsloth's CPU backend ship a left-padded tokenizer for batched generation, as on GPU. | Open |
-| 2026-12-21 | [unsloth #24836](https://github.com/unslothai/unsloth/pull/24836) | Studio's TensorBoard logs land in the run's TensorBoard folder again instead of output_dir/runs. | Open |
-| 2026-12-21 | [unsloth #24834](https://github.com/unslothai/unsloth/pull/24834) | Studio GRPO rewards correct answers on QA datasets that list several accepted answers. | Open |
-| 2026-12-20 | [unsloth #24701](https://github.com/unslothai/unsloth/pull/24701) | Studio SFT no longer drops turns whose role is written human or gpt. | Open |
-| 2026-12-20 | [unsloth #24700](https://github.com/unslothai/unsloth/pull/24700) | Studio preference runs on Alpaca-style rows now train on the instruction together with its input text. | Open |
-| 2026-12-20 | [unsloth-zoo #4003](https://github.com/unslothai/unsloth-zoo/pull/4003) | An MLX adapter with LoRA on lm_head can be reloaded and trained further instead of raising or training nothing. | Open |
+| 2026-12-21 | [unsloth-zoo #4021](https://github.com/unslothai/unsloth-zoo/pull/4021) | Models saved or pushed by Unsloth's CPU backend ship a left-padded tokenizer for batched generation, as on GPU. | Merged |
+| 2026-12-21 | [unsloth #24836](https://github.com/unslothai/unsloth/pull/24836) | Studio's TensorBoard logs land in the run's TensorBoard folder again instead of output_dir/runs. | Merged |
+| 2026-12-21 | [unsloth #24834](https://github.com/unslothai/unsloth/pull/24834) | Studio GRPO rewards correct answers on QA datasets that list several accepted answers. | Merged |
+| 2026-12-20 | [unsloth #24701](https://github.com/unslothai/unsloth/pull/24701) | Studio SFT no longer drops turns whose role is written human or gpt. | Merged |
+| 2026-12-20 | [unsloth #24700](https://github.com/unslothai/unsloth/pull/24700) | Studio preference runs on Alpaca-style rows now train on the instruction together with its input text. | Merged |
+| 2026-12-20 | [unsloth-zoo #4003](https://github.com/unslothai/unsloth-zoo/pull/4003) | An MLX adapter with LoRA on lm_head can be reloaded and trained further instead of raising or training nothing. | Merged |
 | 2026-12-19 | [unsloth #24585](https://github.com/unslothai/unsloth/pull/24585) | Studio preference runs on tool-calling data now train on the tool calls instead of dropping them. | Open |
 | 2026-12-19 | [unsloth-zoo #4000](https://github.com/unslothai/unsloth-zoo/pull/4000) | Norm layers a PEFT adapter was saved to train now keep training when the adapter is continued on MLX. | Open |
 | 2026-12-19 | [unsloth-zoo #3999](https://github.com/unslothai/unsloth-zoo/pull/3999) | Continuing a PEFT adapter with a trained embedding or head on an M1 or M2 Mac no longer turns those matrices into nan on the first step. | Open |
