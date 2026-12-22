@@ -1,12 +1,12 @@
 # Open-source contributions
 
-_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 22, 2026 at 10:51 AM PT_
+_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 22, 2026 at 11:37 AM PT_
 
 | PRs | Merged | Open | Merge rate | Projects | Streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **682** | **358** | **232** | **80%** | **42** | **194 days** |
+| **682** | **359** | **231** | **80%** | **42** | **194 days** |
 
-_3377 GitHub contributions in the last year · 106 in the last 7 days · 461 in the last 30._
+_3380 GitHub contributions in the last year · 109 in the last 7 days · 464 in the last 30._
 
 ## Bug reports
 
@@ -31,7 +31,7 @@ _3377 GitHub contributions in the last year · 106 in the last 7 days · 461 in 
 | 2026-12-19 | [unsloth #24585](https://github.com/unslothai/unsloth/pull/24585) | Studio preference runs on tool-calling data now train on the tool calls instead of dropping them. | Open |
 | 2026-12-19 | [unsloth-zoo #4000](https://github.com/unslothai/unsloth-zoo/pull/4000) | Norm layers a PEFT adapter was saved to train now keep training when the adapter is continued on MLX. | Open |
 | 2026-12-19 | [unsloth-zoo #3999](https://github.com/unslothai/unsloth-zoo/pull/3999) | Continuing a PEFT adapter with a trained embedding or head on an M1 or M2 Mac no longer turns those matrices into nan on the first step. | Open |
-| 2026-12-18 | [unsloth-zoo #3986](https://github.com/unslothai/unsloth-zoo/pull/3986) | CPU LoRA with default targets on DeepSeek style MoE models keeps training the dense and shared expert MLPs when lora_dropout, DoRA or a layer filter is set. | Open |
+| 2026-12-18 | [unsloth-zoo #3986](https://github.com/unslothai/unsloth-zoo/pull/3986) | CPU LoRA with default targets on DeepSeek style MoE models keeps training the dense and shared expert MLPs when lora_dropout, DoRA or a layer filter is set. | Merged |
 | 2026-12-18 | [unsloth-zoo #3984](https://github.com/unslothai/unsloth-zoo/pull/3984) | train_on_responses_only no longer trains on padding when a numpy-formatted split has rows of unequal length. | Closed, fix validated |
 | 2026-12-18 | [unsloth #24431](https://github.com/unslothai/unsloth/pull/24431) | Studio DPO, ORPO, KTO and GRPO runs now train with each row's system column instead of dropping it. | Closed, fix validated |
 | 2026-12-17 | [unsloth #24220](https://github.com/unslothai/unsloth/pull/24220) | Studio GRPO progress shows the step total TRL actually runs, not one step too many per epoch. | Merged |
