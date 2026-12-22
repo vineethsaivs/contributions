@@ -1,12 +1,12 @@
 # Open-source contributions
 
-_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 21, 2026 at 3:15 PM PT_
+_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 22, 2026 at 10:51 AM PT_
 
 | PRs | Merged | Open | Merge rate | Projects | Streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **679** | **358** | **229** | **80%** | **42** | **193 days** |
+| **682** | **358** | **232** | **80%** | **42** | **194 days** |
 
-_3370 GitHub contributions in the last year · 107 in the last 7 days · 480 in the last 30._
+_3377 GitHub contributions in the last year · 106 in the last 7 days · 461 in the last 30._
 
 ## Bug reports
 
@@ -19,6 +19,9 @@ _3370 GitHub contributions in the last year · 107 in the last 7 days · 480 in 
 
 | Date | Project | What | Status |
 |---|---|---|---|
+| 2026-12-22 | [unsloth #25073](https://github.com/unslothai/unsloth/pull/25073) | NEFTune works again on packed SFT batches, which Unsloth builds by default. | Open |
+| 2026-12-22 | [unsloth-zoo #4061](https://github.com/unslothai/unsloth-zoo/pull/4061) | LoRA with dropout on a Mac trains on the gradient of the loss it computed, also with gradient checkpointing on (the default). | Open |
+| 2026-12-22 | [unsloth-zoo #4058](https://github.com/unslothai/unsloth-zoo/pull/4058) | Distilling into a float16 student on a Mac trains on the real gradient instead of one that is mostly zeros. | Open |
 | 2026-12-21 | [unsloth-zoo #4021](https://github.com/unslothai/unsloth-zoo/pull/4021) | Models saved or pushed by Unsloth's CPU backend ship a left-padded tokenizer for batched generation, as on GPU. | Open |
 | 2026-12-21 | [unsloth #24836](https://github.com/unslothai/unsloth/pull/24836) | Studio's TensorBoard logs land in the run's TensorBoard folder again instead of output_dir/runs. | Open |
 | 2026-12-21 | [unsloth #24834](https://github.com/unslothai/unsloth/pull/24834) | Studio GRPO rewards correct answers on QA datasets that list several accepted answers. | Open |
@@ -34,9 +37,6 @@ _3370 GitHub contributions in the last year · 107 in the last 7 days · 480 in 
 | 2026-12-17 | [unsloth #24220](https://github.com/unslothai/unsloth/pull/24220) | Studio GRPO progress shows the step total TRL actually runs, not one step too many per epoch. | Merged |
 | 2026-12-17 | [unsloth #24219](https://github.com/unslothai/unsloth/pull/24219) | Studio GRPO numeric_match scores -$5 and the Unicode minus as negative numbers instead of positive ones. | Merged |
 | 2026-12-17 | [unsloth #24216](https://github.com/unslothai/unsloth/pull/24216) | Studio GRPO and DPO, ORPO and KTO datasets with User, Assistant or System roles are read the same as lowercase ones. | Merged |
-| 2026-12-16 | [unsloth #24004](https://github.com/unslothai/unsloth/pull/24004) | RawTextDataLoader tokenized chunks start with BOS, so continued pretraining no longer trains without it. | Merged |
-| 2026-12-16 | [unsloth #24002](https://github.com/unslothai/unsloth/pull/24002) | Studio keeps the system prompt of datasets that name the column system_prompt or system_instruction. | Merged |
-| 2026-12-16 | [unsloth-zoo #3881](https://github.com/unslothai/unsloth-zoo/pull/3881) | MLX get_peft_model skips wrapping when the model already has LoRA adapters, so a reloaded adapter can be trained and saved again. | Merged |
 
 _Showing the 18 most recent. Open `index.html` for the full visual dashboard._
 
