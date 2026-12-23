@@ -1,12 +1,12 @@
 # Open-source contributions
 
-_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 23, 2026 at 11:55 AM PT_
+_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 23, 2026 at 12:26 PM PT_
 
 | PRs | Merged | Open | Merge rate | Projects | Streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **690** | **371** | **227** | **80%** | **42** | **195 days** |
+| **691** | **371** | **228** | **80%** | **42** | **195 days** |
 
-_3423 GitHub contributions in the last year · 143 in the last 7 days · 468 in the last 30._
+_3426 GitHub contributions in the last year · 146 in the last 7 days · 471 in the last 30._
 
 ## Bug reports
 
@@ -19,6 +19,7 @@ _3423 GitHub contributions in the last year · 143 in the last 7 days · 468 in 
 
 | Date | Project | What | Status |
 |---|---|---|---|
+| 2026-12-23 | [unsloth-zoo #4157](https://github.com/unslothai/unsloth-zoo/pull/4157) | A follow-up Gemma 4 or Gemma 3n chat turn in a speculative batch on a Mac reads its own words. | Open |
 | 2026-12-23 | [unsloth-zoo #4155](https://github.com/unslothai/unsloth-zoo/pull/4155) | Fine-tuning FastVLM on a Mac teaches it the answers it is shown. | Open |
 | 2026-12-23 | [unsloth-zoo #4154](https://github.com/unslothai/unsloth-zoo/pull/4154) | Gemma 3n answers properly on a Mac, and GRPO samples its rollouts from the model it trains. | Open |
 | 2026-12-23 | [unsloth #25522](https://github.com/unslothai/unsloth/pull/25522) | Saving a QLoRA model as merged bitsandbytes 4-bit keeps what it learned. | Open |
@@ -37,7 +38,7 @@ _3423 GitHub contributions in the last year · 143 in the last 7 days · 468 in 
 | 2026-12-20 | [unsloth #24700](https://github.com/unslothai/unsloth/pull/24700) | Studio preference runs on Alpaca-style rows now train on the instruction together with its input text. | Merged |
 | 2026-12-20 | [unsloth-zoo #4003](https://github.com/unslothai/unsloth-zoo/pull/4003) | An MLX adapter with LoRA on lm_head can be reloaded and trained further instead of raising or training nothing. | Merged |
 
-_Showing the 17 most recent. Open `index.html` for the full visual dashboard._
+_Showing the 18 most recent. Open `index.html` for the full visual dashboard._
 
 ---
 _Statuses are refreshed straight from the GitHub API, so this page reflects the live state of every pull request._
