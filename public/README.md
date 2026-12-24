@@ -1,12 +1,12 @@
 # Open-source contributions
 
-_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 23, 2026 at 12:26 PM PT_
+_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 24, 2026 at 1:42 AM PT_
 
 | PRs | Merged | Open | Merge rate | Projects | Streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **691** | **371** | **228** | **80%** | **42** | **195 days** |
+| **693** | **372** | **229** | **80%** | **42** | **196 days** |
 
-_3426 GitHub contributions in the last year · 146 in the last 7 days · 471 in the last 30._
+_3439 GitHub contributions in the last year · 133 in the last 7 days · 442 in the last 30._
 
 ## Bug reports
 
@@ -19,6 +19,8 @@ _3426 GitHub contributions in the last year · 146 in the last 7 days · 471 in 
 
 | Date | Project | What | Status |
 |---|---|---|---|
+| 2026-12-24 | [unsloth #25819](https://github.com/unslothai/unsloth/pull/25819) | Tool-calling finetunes no longer learn to pass every other tool's parameters as null. | Open |
+| 2026-12-24 | [unsloth-zoo #4203](https://github.com/unslothai/unsloth-zoo/pull/4203) | GRPO on a Mac no longer teaches a model to write answers the grader cannot read. | Open |
 | 2026-12-23 | [unsloth-zoo #4157](https://github.com/unslothai/unsloth-zoo/pull/4157) | A follow-up Gemma 4 or Gemma 3n chat turn in a speculative batch on a Mac reads its own words. | Open |
 | 2026-12-23 | [unsloth-zoo #4155](https://github.com/unslothai/unsloth-zoo/pull/4155) | Fine-tuning FastVLM on a Mac teaches it the answers it is shown. | Open |
 | 2026-12-23 | [unsloth-zoo #4154](https://github.com/unslothai/unsloth-zoo/pull/4154) | Gemma 3n answers properly on a Mac, and GRPO samples its rollouts from the model it trains. | Open |
@@ -34,11 +36,8 @@ _3426 GitHub contributions in the last year · 146 in the last 7 days · 471 in 
 | 2026-12-21 | [unsloth-zoo #4021](https://github.com/unslothai/unsloth-zoo/pull/4021) | Models saved or pushed by Unsloth's CPU backend ship a left-padded tokenizer for batched generation, as on GPU. | Merged |
 | 2026-12-21 | [unsloth #24836](https://github.com/unslothai/unsloth/pull/24836) | Studio's TensorBoard logs land in the run's TensorBoard folder again instead of output_dir/runs. | Merged |
 | 2026-12-21 | [unsloth #24834](https://github.com/unslothai/unsloth/pull/24834) | Studio GRPO rewards correct answers on QA datasets that list several accepted answers. | Merged |
-| 2026-12-20 | [unsloth #24701](https://github.com/unslothai/unsloth/pull/24701) | Studio SFT no longer drops turns whose role is written human or gpt. | Merged |
-| 2026-12-20 | [unsloth #24700](https://github.com/unslothai/unsloth/pull/24700) | Studio preference runs on Alpaca-style rows now train on the instruction together with its input text. | Merged |
-| 2026-12-20 | [unsloth-zoo #4003](https://github.com/unslothai/unsloth-zoo/pull/4003) | An MLX adapter with LoRA on lm_head can be reloaded and trained further instead of raising or training nothing. | Merged |
 
-_Showing the 18 most recent. Open `index.html` for the full visual dashboard._
+_Showing the 17 most recent. Open `index.html` for the full visual dashboard._
 
 ---
 _Statuses are refreshed straight from the GitHub API, so this page reflects the live state of every pull request._
