@@ -1,12 +1,12 @@
 # Open-source contributions
 
-_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 24, 2026 at 6:43 PM PT_
+_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 24, 2026 at 9:27 PM PT_
 
 | PRs | Merged | Open | Merge rate | Projects | Streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **697** | **372** | **231** | **80%** | **42** | **196 days** |
+| **698** | **372** | **232** | **80%** | **42** | **196 days** |
 
-_3456 GitHub contributions in the last year · 150 in the last 7 days · 459 in the last 30._
+_3459 GitHub contributions in the last year · 153 in the last 7 days · 462 in the last 30._
 
 ## Bug reports
 
@@ -19,6 +19,7 @@ _3456 GitHub contributions in the last year · 150 in the last 7 days · 459 in 
 
 | Date | Project | What | Status |
 |---|---|---|---|
+| 2026-12-24 | [DeepSpeed #9412](https://github.com/deepspeedai/DeepSpeed/pull/9412) | Training no longer hangs in its first step when only some stages of a pipeline model have MoE layers. | Open |
 | 2026-12-24 | [unsloth-zoo #4256](https://github.com/unslothai/unsloth-zoo/pull/4256) | KTO on a Mac now trains on good and bad answers mixed, instead of every good answer first and every bad one after. | Open |
 | 2026-12-24 | [unsloth #26033](https://github.com/unslothai/unsloth/pull/26033) | Text-diffusion eval_loss now compares checkpoints instead of lucky noise draws. | Open |
 | 2026-12-24 | [unsloth-zoo #4252](https://github.com/unslothai/unsloth-zoo/pull/4252) | Muon on a Mac now trains the experts of a mixture-of-experts model at full strength. | Open |
@@ -38,7 +39,7 @@ _3456 GitHub contributions in the last year · 150 in the last 7 days · 459 in 
 | 2026-12-22 | [unsloth-zoo #4061](https://github.com/unslothai/unsloth-zoo/pull/4061) | LoRA with dropout on a Mac trains on the gradient of the loss it computed, also with gradient checkpointing on (the default). | Merged |
 | 2026-12-22 | [unsloth-zoo #4058](https://github.com/unslothai/unsloth-zoo/pull/4058) | Distilling into a float16 student on a Mac trains on the real gradient instead of one that is mostly zeros. | Merged |
 
-_Showing the 18 most recent. Open `index.html` for the full visual dashboard._
+_Showing the 19 most recent. Open `index.html` for the full visual dashboard._
 
 ---
 _Statuses are refreshed straight from the GitHub API, so this page reflects the live state of every pull request._
