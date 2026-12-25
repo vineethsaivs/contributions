@@ -1,12 +1,12 @@
 # Open-source contributions
 
-_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 25, 2026 at 12:05 PM PT_
+_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 25, 2026 at 12:21 PM PT_
 
 | PRs | Merged | Open | Merge rate | Projects | Streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **707** | **376** | **236** | **80%** | **42** | **197 days** |
+| **708** | **376** | **237** | **80%** | **42** | **197 days** |
 
-_3479 GitHub contributions in the last year · 137 in the last 7 days · 449 in the last 30._
+_3482 GitHub contributions in the last year · 140 in the last 7 days · 452 in the last 30._
 
 ## Bug reports
 
@@ -19,6 +19,7 @@ _3479 GitHub contributions in the last year · 137 in the last 7 days · 449 in 
 
 | Date | Project | What | Status |
 |---|---|---|---|
+| 2026-12-25 | [unsloth #26677](https://github.com/unslothai/unsloth/pull/26677) | DoRA training of GPT-2 in bfloat16 works again with gradient checkpointing. | Open |
 | 2026-12-25 | [unsloth-zoo #4371](https://github.com/unslothai/unsloth-zoo/pull/4371) | On a CPU, LayerNorm gradients no longer depend on the number of threads, and LoRA's new tokens learn from every time they appear. | Open |
 | 2026-12-25 | [unsloth #26580](https://github.com/unslothai/unsloth/pull/26580) | NVFP4 exports of Gemma 3 and Llama 3.2 Vision can see again, and W4A16 exports of Gemma 3 and Llama 4 work. | Open |
 | 2026-12-25 | [unsloth #26554](https://github.com/unslothai/unsloth/pull/26554) | Exporting an INT4 model (Gemma 4 QAT, Qwen3) as INT4 again no longer moves its weights. | Open |
@@ -36,7 +37,7 @@ _3479 GitHub contributions in the last year · 137 in the last 7 days · 449 in 
 | 2026-12-24 | [unsloth #25819](https://github.com/unslothai/unsloth/pull/25819) | Tool-calling finetunes no longer learn to pass every other tool's parameters as null. | Merged |
 | 2026-12-24 | [unsloth-zoo #4203](https://github.com/unslothai/unsloth-zoo/pull/4203) | GRPO on a Mac no longer teaches a model to write answers the grader cannot read. | Open |
 
-_Showing the 16 most recent. Open `index.html` for the full visual dashboard._
+_Showing the 17 most recent. Open `index.html` for the full visual dashboard._
 
 ---
 _Statuses are refreshed straight from the GitHub API, so this page reflects the live state of every pull request._
