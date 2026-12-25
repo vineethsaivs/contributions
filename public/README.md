@@ -1,12 +1,12 @@
 # Open-source contributions
 
-_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 25, 2026 at 3:12 AM PT_
+_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 25, 2026 at 8:14 AM PT_
 
 | PRs | Merged | Open | Merge rate | Projects | Streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **704** | **376** | **234** | **80%** | **42** | **197 days** |
+| **706** | **376** | **235** | **80%** | **42** | **197 days** |
 
-_3472 GitHub contributions in the last year · 130 in the last 7 days · 442 in the last 30._
+_3476 GitHub contributions in the last year · 134 in the last 7 days · 446 in the last 30._
 
 ## Bug reports
 
@@ -19,6 +19,8 @@ _3472 GitHub contributions in the last year · 130 in the last 7 days · 442 in 
 
 | Date | Project | What | Status |
 |---|---|---|---|
+| 2026-12-25 | [unsloth #26580](https://github.com/unslothai/unsloth/pull/26580) | NVFP4 exports of Gemma 3 and Llama 3.2 Vision can see again, and W4A16 exports of Gemma 3 and Llama 4 work. | Open |
+| 2026-12-25 | [unsloth #26554](https://github.com/unslothai/unsloth/pull/26554) | Exporting an INT4 model (Gemma 4 QAT, Qwen3) as INT4 again no longer moves its weights. | Open |
 | 2026-12-25 | [unsloth-zoo #4346](https://github.com/unslothai/unsloth-zoo/pull/4346) | Asking a freshly trained model on a Mac the same question twice gives the same greedy answer. | Open |
 | 2026-12-25 | [unsloth-zoo #4344](https://github.com/unslothai/unsloth-zoo/pull/4344) | Training resumed from a checkpoint on a Mac now ends with the same model as a run that was never stopped. | Open |
 | 2026-12-25 | [unsloth-zoo #4339](https://github.com/unslothai/unsloth-zoo/pull/4339) | Clef training on a Mac no longer counts a question four times as much because its record is short. | Open |
@@ -38,7 +40,7 @@ _3472 GitHub contributions in the last year · 130 in the last 7 days · 442 in 
 | 2026-12-23 | [unsloth #25522](https://github.com/unslothai/unsloth/pull/25522) | Saving a QLoRA model as merged bitsandbytes 4-bit keeps what it learned. | Closed, superseded |
 | 2026-12-23 | [unsloth #25521](https://github.com/unslothai/unsloth/pull/25521) | A LoRA trained on a Q4 GGUF survives being merged back into a Q4 GGUF of the same size. | Closed, superseded |
 
-_Showing the 18 most recent. Open `index.html` for the full visual dashboard._
+_Showing the 20 most recent. Open `index.html` for the full visual dashboard._
 
 ---
 _Statuses are refreshed straight from the GitHub API, so this page reflects the live state of every pull request._
