@@ -1,12 +1,12 @@
 # Open-source contributions
 
-_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 25, 2026 at 8:14 AM PT_
+_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 25, 2026 at 12:05 PM PT_
 
 | PRs | Merged | Open | Merge rate | Projects | Streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **706** | **376** | **235** | **80%** | **42** | **197 days** |
+| **707** | **376** | **236** | **80%** | **42** | **197 days** |
 
-_3476 GitHub contributions in the last year · 134 in the last 7 days · 446 in the last 30._
+_3479 GitHub contributions in the last year · 137 in the last 7 days · 449 in the last 30._
 
 ## Bug reports
 
@@ -19,6 +19,7 @@ _3476 GitHub contributions in the last year · 134 in the last 7 days · 446 in 
 
 | Date | Project | What | Status |
 |---|---|---|---|
+| 2026-12-25 | [unsloth-zoo #4371](https://github.com/unslothai/unsloth-zoo/pull/4371) | On a CPU, LayerNorm gradients no longer depend on the number of threads, and LoRA's new tokens learn from every time they appear. | Open |
 | 2026-12-25 | [unsloth #26580](https://github.com/unslothai/unsloth/pull/26580) | NVFP4 exports of Gemma 3 and Llama 3.2 Vision can see again, and W4A16 exports of Gemma 3 and Llama 4 work. | Open |
 | 2026-12-25 | [unsloth #26554](https://github.com/unslothai/unsloth/pull/26554) | Exporting an INT4 model (Gemma 4 QAT, Qwen3) as INT4 again no longer moves its weights. | Open |
 | 2026-12-25 | [unsloth-zoo #4346](https://github.com/unslothai/unsloth-zoo/pull/4346) | Asking a freshly trained model on a Mac the same question twice gives the same greedy answer. | Open |
@@ -34,13 +35,8 @@ _3476 GitHub contributions in the last year · 134 in the last 7 days · 446 in 
 | 2026-12-24 | [unsloth #26018](https://github.com/unslothai/unsloth/pull/26018) | After a PiSSA fine-tune, the base model in Studio's Compare answers normally instead of with gibberish. | Merged |
 | 2026-12-24 | [unsloth #25819](https://github.com/unslothai/unsloth/pull/25819) | Tool-calling finetunes no longer learn to pass every other tool's parameters as null. | Merged |
 | 2026-12-24 | [unsloth-zoo #4203](https://github.com/unslothai/unsloth-zoo/pull/4203) | GRPO on a Mac no longer teaches a model to write answers the grader cannot read. | Open |
-| 2026-12-23 | [unsloth-zoo #4157](https://github.com/unslothai/unsloth-zoo/pull/4157) | A follow-up Gemma 4 or Gemma 3n chat turn in a speculative batch on a Mac reads its own words. | Open |
-| 2026-12-23 | [unsloth-zoo #4155](https://github.com/unslothai/unsloth-zoo/pull/4155) | Fine-tuning FastVLM on a Mac teaches it the answers it is shown. | Open |
-| 2026-12-23 | [unsloth-zoo #4154](https://github.com/unslothai/unsloth-zoo/pull/4154) | Gemma 3n answers properly on a Mac, and GRPO samples its rollouts from the model it trains. | Open |
-| 2026-12-23 | [unsloth #25522](https://github.com/unslothai/unsloth/pull/25522) | Saving a QLoRA model as merged bitsandbytes 4-bit keeps what it learned. | Closed, superseded |
-| 2026-12-23 | [unsloth #25521](https://github.com/unslothai/unsloth/pull/25521) | A LoRA trained on a Q4 GGUF survives being merged back into a Q4 GGUF of the same size. | Closed, superseded |
 
-_Showing the 20 most recent. Open `index.html` for the full visual dashboard._
+_Showing the 16 most recent. Open `index.html` for the full visual dashboard._
 
 ---
 _Statuses are refreshed straight from the GitHub API, so this page reflects the live state of every pull request._
