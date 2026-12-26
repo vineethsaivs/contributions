@@ -1,12 +1,12 @@
 # Open-source contributions
 
-_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 25, 2026 at 12:21 PM PT_
+_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 25, 2026 at 7:47 PM PT_
 
 | PRs | Merged | Open | Merge rate | Projects | Streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **708** | **376** | **237** | **80%** | **42** | **197 days** |
+| **711** | **376** | **240** | **80%** | **42** | **197 days** |
 
-_3482 GitHub contributions in the last year · 140 in the last 7 days · 452 in the last 30._
+_3487 GitHub contributions in the last year · 145 in the last 7 days · 457 in the last 30._
 
 ## Bug reports
 
@@ -19,6 +19,9 @@ _3482 GitHub contributions in the last year · 140 in the last 7 days · 452 in 
 
 | Date | Project | What | Status |
 |---|---|---|---|
+| 2026-12-25 | [unsloth-zoo #4396](https://github.com/unslothai/unsloth-zoo/pull/4396) | On a Mac, a mixture-of-experts model keeps sending its tokens to the experts it was trained with. | Open |
+| 2026-12-25 | [unsloth-zoo #4381](https://github.com/unslothai/unsloth-zoo/pull/4381) | A portrait phone photo is trained upright, as the model sees it at inference. | Open |
+| 2026-12-25 | [unsloth-zoo #4376](https://github.com/unslothai/unsloth-zoo/pull/4376) | The time written next to each video frame in a training prompt is now the time of that frame. | Open |
 | 2026-12-25 | [unsloth #26677](https://github.com/unslothai/unsloth/pull/26677) | DoRA training of GPT-2 in bfloat16 works again with gradient checkpointing. | Open |
 | 2026-12-25 | [unsloth-zoo #4371](https://github.com/unslothai/unsloth-zoo/pull/4371) | On a CPU, LayerNorm gradients no longer depend on the number of threads, and LoRA's new tokens learn from every time they appear. | Open |
 | 2026-12-25 | [unsloth #26580](https://github.com/unslothai/unsloth/pull/26580) | NVFP4 exports of Gemma 3 and Llama 3.2 Vision can see again, and W4A16 exports of Gemma 3 and Llama 4 work. | Open |
@@ -37,7 +40,7 @@ _3482 GitHub contributions in the last year · 140 in the last 7 days · 452 in 
 | 2026-12-24 | [unsloth #25819](https://github.com/unslothai/unsloth/pull/25819) | Tool-calling finetunes no longer learn to pass every other tool's parameters as null. | Merged |
 | 2026-12-24 | [unsloth-zoo #4203](https://github.com/unslothai/unsloth-zoo/pull/4203) | GRPO on a Mac no longer teaches a model to write answers the grader cannot read. | Open |
 
-_Showing the 17 most recent. Open `index.html` for the full visual dashboard._
+_Showing the 20 most recent. Open `index.html` for the full visual dashboard._
 
 ---
 _Statuses are refreshed straight from the GitHub API, so this page reflects the live state of every pull request._
