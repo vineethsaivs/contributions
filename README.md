@@ -1,12 +1,12 @@
 # Open-source contributions
 
-_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 27, 2026 at 12:17 AM PT_
+_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 27, 2026 at 2:06 AM PT_
 
 | PRs | Merged | Open | Merge rate | Projects | Streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **716** | **385** | **236** | **80%** | **42** | **199 days** |
+| **716** | **393** | **228** | **81%** | **42** | **199 days** |
 
-_3508 GitHub contributions in the last year · 145 in the last 7 days · 437 in the last 30._
+_3517 GitHub contributions in the last year · 154 in the last 7 days · 446 in the last 30._
 
 ## Bug reports
 
@@ -25,11 +25,11 @@ _3508 GitHub contributions in the last year · 145 in the last 7 days · 437 in 
 | 2026-12-26 | [unsloth-zoo #4469](https://github.com/unslothai/unsloth-zoo/pull/4469) | Small text in training pictures stays readable for tiled vision models, at the same number of tokens. | Merged |
 | 2026-12-25 | [unsloth-zoo #4400](https://github.com/unslothai/unsloth-zoo/pull/4400) | A fine-tuned EmbeddingGemma gives the same embeddings in llama.cpp as in Python. | Merged |
 | 2026-12-25 | [unsloth-zoo #4396](https://github.com/unslothai/unsloth-zoo/pull/4396) | On a Mac, a mixture-of-experts model keeps sending its tokens to the experts it was trained with. | Open |
-| 2026-12-25 | [unsloth-zoo #4381](https://github.com/unslothai/unsloth-zoo/pull/4381) | A portrait phone photo is trained upright, as the model sees it at inference. | Open |
+| 2026-12-25 | [unsloth-zoo #4381](https://github.com/unslothai/unsloth-zoo/pull/4381) | A portrait phone photo is trained upright, as the model sees it at inference. | Merged |
 | 2026-12-25 | [unsloth-zoo #4376](https://github.com/unslothai/unsloth-zoo/pull/4376) | The time written next to each video frame in a training prompt is now the time of that frame. | Merged |
 | 2026-12-25 | [unsloth #26677](https://github.com/unslothai/unsloth/pull/26677) | DoRA training of GPT-2 in bfloat16 works again with gradient checkpointing. | Merged |
 | 2026-12-25 | [unsloth-zoo #4371](https://github.com/unslothai/unsloth-zoo/pull/4371) | On a CPU, LayerNorm gradients no longer depend on the number of threads, and LoRA's new tokens learn from every time they appear. | Merged |
-| 2026-12-25 | [unsloth #26580](https://github.com/unslothai/unsloth/pull/26580) | NVFP4 exports of Gemma 3 and Llama 3.2 Vision can see again, and W4A16 exports of Gemma 3 and Llama 4 work. | Open |
+| 2026-12-25 | [unsloth #26580](https://github.com/unslothai/unsloth/pull/26580) | NVFP4 exports of Gemma 3 and Llama 3.2 Vision can see again, and W4A16 exports of Gemma 3 and Llama 4 work. | Merged |
 | 2026-12-25 | [unsloth #26554](https://github.com/unslothai/unsloth/pull/26554) | Exporting an INT4 model (Gemma 4 QAT, Qwen3) as INT4 again no longer moves its weights. | Merged |
 | 2026-12-25 | [unsloth-zoo #4346](https://github.com/unslothai/unsloth-zoo/pull/4346) | Asking a freshly trained model on a Mac the same question twice gives the same greedy answer. | Open |
 | 2026-12-25 | [unsloth-zoo #4344](https://github.com/unslothai/unsloth-zoo/pull/4344) | Training resumed from a checkpoint on a Mac now ends with the same model as a run that was never stopped. | Open |
