@@ -1,12 +1,12 @@
 # Open-source contributions
 
-_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 27, 2026 at 5:10 AM PT_
+_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 27, 2026 at 12:40 PM PT_
 
 | PRs | Merged | Open | Merge rate | Projects | Streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **716** | **396** | **225** | **81%** | **42** | **199 days** |
+| **720** | **398** | **227** | **81%** | **42** | **199 days** |
 
-_3522 GitHub contributions in the last year · 159 in the last 7 days · 451 in the last 30._
+_3530 GitHub contributions in the last year · 167 in the last 7 days · 459 in the last 30._
 
 ## Bug reports
 
@@ -19,26 +19,30 @@ _3522 GitHub contributions in the last year · 159 in the last 7 days · 451 in 
 
 | Date | Project | What | Status |
 |---|---|---|---|
+| 2026-12-27 | [unsloth #27555](https://github.com/unslothai/unsloth/pull/27555) | The frozen teacher of a base-model distillation reads clean embeddings when NEFTune is on. | Open |
+| 2026-12-27 | [unsloth-zoo #4533](https://github.com/unslothai/unsloth-zoo/pull/4533) | gpt-oss fine-tuned on multi-turn chats learns to stop after every answer, not only the last. | Open |
+| 2026-12-27 | [unsloth-zoo #4532](https://github.com/unslothai/unsloth-zoo/pull/4532) | DeepSeek V4 on a Mac no longer loses half of each short-range memory block while it writes. | Open |
+| 2026-12-27 | [unsloth-zoo #4531](https://github.com/unslothai/unsloth-zoo/pull/4531) | DeepSeek V4 on a Mac could read its own answer while it was trained on it; now it cannot. | Open |
 | 2026-12-27 | [unsloth-zoo #4488](https://github.com/unslothai/unsloth-zoo/pull/4488) | Fine-tuning Qwen3, GLM-4.5 or Gemma 4 on multi-turn reasoning chats no longer teaches the model to skip its reasoning in a new chat. | Open |
 | 2026-12-26 | [unsloth-zoo #4483](https://github.com/unslothai/unsloth-zoo/pull/4483) | A fine-tuned Phi-3.5 exported to GGUF gets the prompt tokens it was trained on, not only when its folder is called phi3. | Open |
 | 2026-12-26 | [unsloth-zoo #4482](https://github.com/unslothai/unsloth-zoo/pull/4482) | 16-bit X-rays, scans and depth maps keep their picture in vision training and inference, instead of turning white. | Open |
 | 2026-12-26 | [unsloth-zoo #4469](https://github.com/unslothai/unsloth-zoo/pull/4469) | Small text in training pictures stays readable for tiled vision models, at the same number of tokens. | Merged |
 | 2026-12-25 | [unsloth-zoo #4400](https://github.com/unslothai/unsloth-zoo/pull/4400) | A fine-tuned EmbeddingGemma gives the same embeddings in llama.cpp as in Python. | Merged |
-| 2026-12-25 | [unsloth-zoo #4396](https://github.com/unslothai/unsloth-zoo/pull/4396) | On a Mac, a mixture-of-experts model keeps sending its tokens to the experts it was trained with. | Open |
+| 2026-12-25 | [unsloth-zoo #4396](https://github.com/unslothai/unsloth-zoo/pull/4396) | On a Mac, a mixture-of-experts model keeps sending its tokens to the experts it was trained with. | Merged |
 | 2026-12-25 | [unsloth-zoo #4381](https://github.com/unslothai/unsloth-zoo/pull/4381) | A portrait phone photo is trained upright, as the model sees it at inference. | Merged |
 | 2026-12-25 | [unsloth-zoo #4376](https://github.com/unslothai/unsloth-zoo/pull/4376) | The time written next to each video frame in a training prompt is now the time of that frame. | Merged |
 | 2026-12-25 | [unsloth #26677](https://github.com/unslothai/unsloth/pull/26677) | DoRA training of GPT-2 in bfloat16 works again with gradient checkpointing. | Merged |
 | 2026-12-25 | [unsloth-zoo #4371](https://github.com/unslothai/unsloth-zoo/pull/4371) | On a CPU, LayerNorm gradients no longer depend on the number of threads, and LoRA's new tokens learn from every time they appear. | Merged |
 | 2026-12-25 | [unsloth #26580](https://github.com/unslothai/unsloth/pull/26580) | NVFP4 exports of Gemma 3 and Llama 3.2 Vision can see again, and W4A16 exports of Gemma 3 and Llama 4 work. | Merged |
 | 2026-12-25 | [unsloth #26554](https://github.com/unslothai/unsloth/pull/26554) | Exporting an INT4 model (Gemma 4 QAT, Qwen3) as INT4 again no longer moves its weights. | Merged |
-| 2026-12-25 | [unsloth-zoo #4346](https://github.com/unslothai/unsloth-zoo/pull/4346) | Asking a freshly trained model on a Mac the same question twice gives the same greedy answer. | Open |
+| 2026-12-25 | [unsloth-zoo #4346](https://github.com/unslothai/unsloth-zoo/pull/4346) | Asking a freshly trained model on a Mac the same question twice gives the same greedy answer. | Merged |
 | 2026-12-25 | [unsloth-zoo #4344](https://github.com/unslothai/unsloth-zoo/pull/4344) | Training resumed from a checkpoint on a Mac now ends with the same model as a run that was never stopped. | Merged |
 | 2026-12-25 | [unsloth-zoo #4339](https://github.com/unslothai/unsloth-zoo/pull/4339) | Clef training on a Mac no longer counts a question four times as much because its record is short. | Merged |
 | 2026-12-25 | [unsloth #26465](https://github.com/unslothai/unsloth/pull/26465) | Clef decision models learn as much from a question in a long record as from one in a short record when gradients are accumulated. | Merged |
 | 2026-12-25 | [unsloth #26462](https://github.com/unslothai/unsloth/pull/26462) | NEFTune no longer gets louder with every GPU a long row is split over. | Merged |
 | 2026-12-25 | [unsloth #26461](https://github.com/unslothai/unsloth/pull/26461) | KTO's KL term compares answers from different prompts again, instead of the very rows it trains on. | Merged |
 
-_Showing the 18 most recent. Open `index.html` for the full visual dashboard._
+_Showing the 22 most recent. Open `index.html` for the full visual dashboard._
 
 ---
 _Statuses are refreshed straight from the GitHub API, so this page reflects the live state of every pull request._
