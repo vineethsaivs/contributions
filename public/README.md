@@ -1,12 +1,12 @@
 # Open-source contributions
 
-_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 27, 2026 at 2:06 AM PT_
+_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 27, 2026 at 5:10 AM PT_
 
 | PRs | Merged | Open | Merge rate | Projects | Streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **716** | **393** | **228** | **81%** | **42** | **199 days** |
+| **716** | **396** | **225** | **81%** | **42** | **199 days** |
 
-_3517 GitHub contributions in the last year · 154 in the last 7 days · 446 in the last 30._
+_3522 GitHub contributions in the last year · 159 in the last 7 days · 451 in the last 30._
 
 ## Bug reports
 
@@ -32,8 +32,8 @@ _3517 GitHub contributions in the last year · 154 in the last 7 days · 446 in 
 | 2026-12-25 | [unsloth #26580](https://github.com/unslothai/unsloth/pull/26580) | NVFP4 exports of Gemma 3 and Llama 3.2 Vision can see again, and W4A16 exports of Gemma 3 and Llama 4 work. | Merged |
 | 2026-12-25 | [unsloth #26554](https://github.com/unslothai/unsloth/pull/26554) | Exporting an INT4 model (Gemma 4 QAT, Qwen3) as INT4 again no longer moves its weights. | Merged |
 | 2026-12-25 | [unsloth-zoo #4346](https://github.com/unslothai/unsloth-zoo/pull/4346) | Asking a freshly trained model on a Mac the same question twice gives the same greedy answer. | Open |
-| 2026-12-25 | [unsloth-zoo #4344](https://github.com/unslothai/unsloth-zoo/pull/4344) | Training resumed from a checkpoint on a Mac now ends with the same model as a run that was never stopped. | Open |
-| 2026-12-25 | [unsloth-zoo #4339](https://github.com/unslothai/unsloth-zoo/pull/4339) | Clef training on a Mac no longer counts a question four times as much because its record is short. | Open |
+| 2026-12-25 | [unsloth-zoo #4344](https://github.com/unslothai/unsloth-zoo/pull/4344) | Training resumed from a checkpoint on a Mac now ends with the same model as a run that was never stopped. | Merged |
+| 2026-12-25 | [unsloth-zoo #4339](https://github.com/unslothai/unsloth-zoo/pull/4339) | Clef training on a Mac no longer counts a question four times as much because its record is short. | Merged |
 | 2026-12-25 | [unsloth #26465](https://github.com/unslothai/unsloth/pull/26465) | Clef decision models learn as much from a question in a long record as from one in a short record when gradients are accumulated. | Merged |
 | 2026-12-25 | [unsloth #26462](https://github.com/unslothai/unsloth/pull/26462) | NEFTune no longer gets louder with every GPU a long row is split over. | Merged |
 | 2026-12-25 | [unsloth #26461](https://github.com/unslothai/unsloth/pull/26461) | KTO's KL term compares answers from different prompts again, instead of the very rows it trains on. | Merged |
