@@ -1,12 +1,12 @@
 # Open-source contributions
 
-_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 27, 2026 at 2:44 PM PT_
+_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 28, 2026 at 12:42 PM PT_
 
 | PRs | Merged | Open | Merge rate | Projects | Streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **720** | **399** | **226** | **81%** | **42** | **199 days** |
+| **724** | **405** | **224** | **81%** | **42** | **200 days** |
 
-_3533 GitHub contributions in the last year · 170 in the last 7 days · 462 in the last 30._
+_3563 GitHub contributions in the last year · 188 in the last 7 days · 482 in the last 30._
 
 ## Bug reports
 
@@ -19,13 +19,17 @@ _3533 GitHub contributions in the last year · 170 in the last 7 days · 462 in 
 
 | Date | Project | What | Status |
 |---|---|---|---|
-| 2026-12-27 | [unsloth #27555](https://github.com/unslothai/unsloth/pull/27555) | The frozen teacher of a base-model distillation reads clean embeddings when NEFTune is on. | Open |
-| 2026-12-27 | [unsloth-zoo #4533](https://github.com/unslothai/unsloth-zoo/pull/4533) | gpt-oss fine-tuned on multi-turn chats learns to stop after every answer, not only the last. | Open |
+| 2026-12-28 | [unsloth #27802](https://github.com/unslothai/unsloth/pull/27802) | Training a second LoRA after `merge_and_unload()` no longer drops the first one from the exported model. | Open |
+| 2026-12-28 | [unsloth-zoo #4615](https://github.com/unslothai/unsloth-zoo/pull/4615) | Qwen3-VL's eval_loss on a Mac now includes the image features added to the first decoder layers. | Open |
+| 2026-12-28 | [unsloth-zoo #4614](https://github.com/unslothai/unsloth-zoo/pull/4614) | Short audio clips in a Phi-4-multimodal batch no longer change with the longest clip beside them. | Open |
+| 2026-12-28 | [unsloth-zoo #4605](https://github.com/unslothai/unsloth-zoo/pull/4605) | Preference and GRPO training on a Mac now reads a video's frame rate, as SFT and inference do. | Open |
+| 2026-12-27 | [unsloth #27555](https://github.com/unslothai/unsloth/pull/27555) | The frozen teacher of a base-model distillation reads clean embeddings when NEFTune is on. | Merged |
+| 2026-12-27 | [unsloth-zoo #4533](https://github.com/unslothai/unsloth-zoo/pull/4533) | gpt-oss fine-tuned on multi-turn chats learns to stop after every answer, not only the last. | Merged |
 | 2026-12-27 | [unsloth-zoo #4532](https://github.com/unslothai/unsloth-zoo/pull/4532) | DeepSeek V4 on a Mac no longer loses half of each short-range memory block while it writes. | Open |
-| 2026-12-27 | [unsloth-zoo #4531](https://github.com/unslothai/unsloth-zoo/pull/4531) | DeepSeek V4 on a Mac could read its own answer while it was trained on it; now it cannot. | Open |
-| 2026-12-27 | [unsloth-zoo #4488](https://github.com/unslothai/unsloth-zoo/pull/4488) | Fine-tuning Qwen3, GLM-4.5 or Gemma 4 on multi-turn reasoning chats no longer teaches the model to skip its reasoning in a new chat. | Open |
-| 2026-12-26 | [unsloth-zoo #4483](https://github.com/unslothai/unsloth-zoo/pull/4483) | A fine-tuned Phi-3.5 exported to GGUF gets the prompt tokens it was trained on, not only when its folder is called phi3. | Open |
-| 2026-12-26 | [unsloth-zoo #4482](https://github.com/unslothai/unsloth-zoo/pull/4482) | 16-bit X-rays, scans and depth maps keep their picture in vision training and inference, instead of turning white. | Open |
+| 2026-12-27 | [unsloth-zoo #4531](https://github.com/unslothai/unsloth-zoo/pull/4531) | DeepSeek V4 on a Mac could read its own answer while it was trained on it; now it cannot. | Merged |
+| 2026-12-27 | [unsloth-zoo #4488](https://github.com/unslothai/unsloth-zoo/pull/4488) | Fine-tuning Qwen3, GLM-4.5 or Gemma 4 on multi-turn reasoning chats no longer teaches the model to skip its reasoning in a new chat. | Merged |
+| 2026-12-26 | [unsloth-zoo #4483](https://github.com/unslothai/unsloth-zoo/pull/4483) | A fine-tuned Phi-3.5 exported to GGUF gets the prompt tokens it was trained on, not only when its folder is called phi3. | Merged |
+| 2026-12-26 | [unsloth-zoo #4482](https://github.com/unslothai/unsloth-zoo/pull/4482) | 16-bit X-rays, scans and depth maps keep their picture in vision training and inference, instead of turning white. | Merged |
 | 2026-12-26 | [unsloth-zoo #4469](https://github.com/unslothai/unsloth-zoo/pull/4469) | Small text in training pictures stays readable for tiled vision models, at the same number of tokens. | Merged |
 | 2026-12-25 | [unsloth-zoo #4400](https://github.com/unslothai/unsloth-zoo/pull/4400) | A fine-tuned EmbeddingGemma gives the same embeddings in llama.cpp as in Python. | Merged |
 | 2026-12-25 | [unsloth-zoo #4396](https://github.com/unslothai/unsloth-zoo/pull/4396) | On a Mac, a mixture-of-experts model keeps sending its tokens to the experts it was trained with. | Merged |
@@ -42,7 +46,7 @@ _3533 GitHub contributions in the last year · 170 in the last 7 days · 462 in 
 | 2026-12-25 | [unsloth #26462](https://github.com/unslothai/unsloth/pull/26462) | NEFTune no longer gets louder with every GPU a long row is split over. | Merged |
 | 2026-12-25 | [unsloth #26461](https://github.com/unslothai/unsloth/pull/26461) | KTO's KL term compares answers from different prompts again, instead of the very rows it trains on. | Merged |
 
-_Showing the 22 most recent. Open `index.html` for the full visual dashboard._
+_Showing the 26 most recent. Open `index.html` for the full visual dashboard._
 
 ---
 _Statuses are refreshed straight from the GitHub API, so this page reflects the live state of every pull request._
