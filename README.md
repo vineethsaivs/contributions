@@ -1,12 +1,12 @@
 # Open-source contributions
 
-_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 28, 2026 at 12:42 PM PT_
+_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 28, 2026 at 4:59 PM PT_
 
 | PRs | Merged | Open | Merge rate | Projects | Streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **724** | **405** | **224** | **81%** | **42** | **200 days** |
+| **724** | **406** | **223** | **81%** | **42** | **200 days** |
 
-_3563 GitHub contributions in the last year · 188 in the last 7 days · 482 in the last 30._
+_3566 GitHub contributions in the last year · 191 in the last 7 days · 485 in the last 30._
 
 ## Bug reports
 
@@ -25,7 +25,7 @@ _3563 GitHub contributions in the last year · 188 in the last 7 days · 482 in 
 | 2026-12-28 | [unsloth-zoo #4605](https://github.com/unslothai/unsloth-zoo/pull/4605) | Preference and GRPO training on a Mac now reads a video's frame rate, as SFT and inference do. | Open |
 | 2026-12-27 | [unsloth #27555](https://github.com/unslothai/unsloth/pull/27555) | The frozen teacher of a base-model distillation reads clean embeddings when NEFTune is on. | Merged |
 | 2026-12-27 | [unsloth-zoo #4533](https://github.com/unslothai/unsloth-zoo/pull/4533) | gpt-oss fine-tuned on multi-turn chats learns to stop after every answer, not only the last. | Merged |
-| 2026-12-27 | [unsloth-zoo #4532](https://github.com/unslothai/unsloth-zoo/pull/4532) | DeepSeek V4 on a Mac no longer loses half of each short-range memory block while it writes. | Open |
+| 2026-12-27 | [unsloth-zoo #4532](https://github.com/unslothai/unsloth-zoo/pull/4532) | DeepSeek V4 on a Mac no longer loses half of each short-range memory block while it writes. | Merged |
 | 2026-12-27 | [unsloth-zoo #4531](https://github.com/unslothai/unsloth-zoo/pull/4531) | DeepSeek V4 on a Mac could read its own answer while it was trained on it; now it cannot. | Merged |
 | 2026-12-27 | [unsloth-zoo #4488](https://github.com/unslothai/unsloth-zoo/pull/4488) | Fine-tuning Qwen3, GLM-4.5 or Gemma 4 on multi-turn reasoning chats no longer teaches the model to skip its reasoning in a new chat. | Merged |
 | 2026-12-26 | [unsloth-zoo #4483](https://github.com/unslothai/unsloth-zoo/pull/4483) | A fine-tuned Phi-3.5 exported to GGUF gets the prompt tokens it was trained on, not only when its folder is called phi3. | Merged |
