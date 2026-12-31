@@ -1,12 +1,12 @@
 # Open-source contributions
 
-_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 30, 2026 at 12:52 PM PT_
+_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 30, 2026 at 11:57 PM PT_
 
 | PRs | Merged | Open | Merge rate | Projects | Streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **732** | **412** | **225** | **81%** | **42** | **202 days** |
+| **736** | **412** | **229** | **81%** | **42** | **202 days** |
 
-_3625 GitHub contributions in the last year · 144 in the last 7 days · 511 in the last 30._
+_3631 GitHub contributions in the last year · 150 in the last 7 days · 517 in the last 30._
 
 ## Bug reports
 
@@ -19,6 +19,10 @@ _3625 GitHub contributions in the last year · 144 in the last 7 days · 511 in 
 
 | Date | Project | What | Status |
 |---|---|---|---|
+| 2026-12-31 | [unsloth-zoo #4807](https://github.com/unslothai/unsloth-zoo/pull/4807) | Granite 4 LoRAs move between a Mac and PEFT in both directions without losing their MLP half. | Open |
+| 2026-12-31 | [unsloth-zoo #4806](https://github.com/unslothai/unsloth-zoo/pull/4806) | Chat rows with text around their pictures train on a Mac in the same order as in transformers. | Open |
+| 2026-12-31 | [unsloth #28954](https://github.com/unslothai/unsloth/pull/28954) | Exporting to Ollama after loading a LoRA again gives the same Modelfile as in the training session. | Open |
+| 2026-12-31 | [unsloth #28953](https://github.com/unslothai/unsloth/pull/28953) | Embedding models trained on several GPUs no longer see the same batches in every epoch. | Open |
 | 2026-12-30 | [unsloth #28759](https://github.com/unslothai/unsloth/pull/28759) | Fine-tuning Qwen3-ASR now trains on the transcripts, which were silently left out. | Open |
 | 2026-12-30 | [unsloth-zoo #4770](https://github.com/unslothai/unsloth-zoo/pull/4770) | DPO or KTO after SFT on a Mac is no longer pulled back to the untrained base model. | Open |
 | 2026-12-30 | [unsloth-zoo #4772](https://github.com/unslothai/unsloth-zoo/pull/4772) | GGUF files of LFM2, LFM2-MoE, LFM2-VL and Granite 4 H MoE made on a Mac now work in llama.cpp. | Open |
@@ -31,13 +35,8 @@ _3625 GitHub contributions in the last year · 144 in the last 7 days · 511 in 
 | 2026-12-28 | [unsloth-zoo #4615](https://github.com/unslothai/unsloth-zoo/pull/4615) | Qwen3-VL's eval_loss on a Mac now includes the image features added to the first decoder layers. | Merged |
 | 2026-12-28 | [unsloth-zoo #4614](https://github.com/unslothai/unsloth-zoo/pull/4614) | Short audio clips in a Phi-4-multimodal batch no longer change with the longest clip beside them. | Merged |
 | 2026-12-28 | [unsloth-zoo #4605](https://github.com/unslothai/unsloth-zoo/pull/4605) | Preference and GRPO training on a Mac now reads a video's frame rate, as SFT and inference do. | Merged |
-| 2026-12-27 | [unsloth #27555](https://github.com/unslothai/unsloth/pull/27555) | The frozen teacher of a base-model distillation reads clean embeddings when NEFTune is on. | Merged |
-| 2026-12-27 | [unsloth-zoo #4533](https://github.com/unslothai/unsloth-zoo/pull/4533) | gpt-oss fine-tuned on multi-turn chats learns to stop after every answer, not only the last. | Merged |
-| 2026-12-27 | [unsloth-zoo #4532](https://github.com/unslothai/unsloth-zoo/pull/4532) | DeepSeek V4 on a Mac no longer loses half of each short-range memory block while it writes. | Merged |
-| 2026-12-27 | [unsloth-zoo #4531](https://github.com/unslothai/unsloth-zoo/pull/4531) | DeepSeek V4 on a Mac could read its own answer while it was trained on it; now it cannot. | Merged |
-| 2026-12-27 | [unsloth-zoo #4488](https://github.com/unslothai/unsloth-zoo/pull/4488) | Fine-tuning Qwen3, GLM-4.5 or Gemma 4 on multi-turn reasoning chats no longer teaches the model to skip its reasoning in a new chat. | Merged |
 
-_Showing the 17 most recent. Open `index.html` for the full visual dashboard._
+_Showing the 16 most recent. Open `index.html` for the full visual dashboard._
 
 ---
 _Statuses are refreshed straight from the GitHub API, so this page reflects the live state of every pull request._
