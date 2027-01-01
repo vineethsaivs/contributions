@@ -1,12 +1,12 @@
 # Open-source contributions
 
-_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated December 31, 2026 at 9:01 PM PT_
+_Vineeth Sai · [@vineethsaivs](https://github.com/vineethsaivs) · auto-updated after every contribution · last updated January 1, 2027 at 4:30 AM PT_
 
 | PRs | Merged | Open | Merge rate | Projects | Streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **740** | **422** | **222** | **81%** | **42** | **203 days** |
+| **744** | **422** | **226** | **81%** | **42** | **204 days** |
 
-_3651 GitHub contributions in the last year · 139 in the last 7 days · 531 in the last 30._
+_3658 GitHub contributions in the last year · 116 in the last 7 days · 528 in the last 30._
 
 ## Bug reports
 
@@ -19,6 +19,10 @@ _3651 GitHub contributions in the last year · 139 in the last 7 days · 531 in 
 
 | Date | Project | What | Status |
 |---|---|---|---|
+| 2027-01-01 | [unsloth-zoo #4872](https://github.com/unslothai/unsloth-zoo/pull/4872) | Mistral Small 4 on a Mac has the attention scale that transformers uses. | Open |
+| 2027-01-01 | [unsloth-zoo #4871](https://github.com/unslothai/unsloth-zoo/pull/4871) | Falcon-H1 on a Mac answers and trains as the same model as in transformers. | Open |
+| 2027-01-01 | [unsloth-zoo #4870](https://github.com/unslothai/unsloth-zoo/pull/4870) | Batched prompts of Granite 4, Falcon-H1, OLMoE and five more families get the same answers as in transformers. | Open |
+| 2027-01-01 | [unsloth-zoo #4869](https://github.com/unslothai/unsloth-zoo/pull/4869) | GLM-4.6V on a Mac gets the same token positions as in transformers. | Open |
 | 2026-12-31 | [unsloth #29233](https://github.com/unslothai/unsloth/pull/29233) | `pooling_mode` is respected for encoder models and for inference loads. | Open |
 | 2026-12-31 | [unsloth #29232](https://github.com/unslothai/unsloth/pull/29232) | Merging a LoRA trained on `lm_head` of a tied model no longer breaks the model. | Open |
 | 2026-12-31 | [unsloth #29250](https://github.com/unslothai/unsloth/pull/29250) | LoRA classifiers on DeBERTa-v3 and on BERTs without a pooler answer the same after a reload. | Open |
@@ -31,10 +35,6 @@ _3651 GitHub contributions in the last year · 139 in the last 7 days · 531 in 
 | 2026-12-30 | [unsloth-zoo #4770](https://github.com/unslothai/unsloth-zoo/pull/4770) | DPO or KTO after SFT on a Mac is no longer pulled back to the untrained base model. | Merged |
 | 2026-12-30 | [unsloth-zoo #4772](https://github.com/unslothai/unsloth-zoo/pull/4772) | GGUF files of LFM2, LFM2-MoE, LFM2-VL and Granite 4 H MoE made on a Mac now work in llama.cpp. | Merged |
 | 2026-12-30 | [unsloth-zoo #4767](https://github.com/unslothai/unsloth-zoo/pull/4767) | A gpt-oss fine-tuned on a Mac can now be saved for transformers and llama.cpp, and a 16-bit gpt-oss loads. | Merged |
-| 2026-12-29 | [unsloth-zoo #4689](https://github.com/unslothai/unsloth-zoo/pull/4689) | SFT now says when a base model's end-of-turn token cannot be learned by a LoRA, and prints the setting that fixes it. | Merged |
-| 2026-12-29 | [unsloth-zoo #4688](https://github.com/unslothai/unsloth-zoo/pull/4688) | A model merged to 16-bit on a Mac now opens in transformers with its trained weights and not random ones. | Merged |
-| 2026-12-29 | [unsloth-zoo #4684](https://github.com/unslothai/unsloth-zoo/pull/4684) | Llama 4's picture placeholder tokens are now left out of the labels, as for the other vision models. | Merged |
-| 2026-12-29 | [unsloth #28202](https://github.com/unslothai/unsloth/pull/28202) | GKD with the Liger kernel and `teacher_model = "base"` now learns from the base model and not from itself. | Merged |
 
 _Showing the 16 most recent. Open `index.html` for the full visual dashboard._
 
